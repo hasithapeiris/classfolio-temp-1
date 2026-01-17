@@ -1,0 +1,400 @@
+"use client";
+
+import { useState } from "react";
+import { ChevronDown, CheckCircle2, BookOpen, Layers, Zap } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+
+const SyllabusCoverageSection = () => {
+  const [expandedModule, setExpandedModule] = useState<number | null>(null);
+
+  const modules = [
+    {
+      title: "Database Management Systems",
+      icon: Layers,
+      gradient: "from-red-500 to-amber-500",
+      topics: [
+        "Database Design & ER Diagrams",
+        "Normalization (1NF, 2NF, 3NF, BCNF)",
+        "SQL Queries & Data Manipulation",
+        "Transactions & ACID Properties",
+        "Database Security & Integrity",
+      ],
+    },
+    {
+      title: "Programming Concepts",
+      icon: Zap,
+      gradient: "from-amber-500 to-yellow-400",
+      topics: [
+        "Object-Oriented Programming (OOP)",
+        "Data Structures & Algorithms",
+        "Problem Solving Techniques",
+        "Recursion & Dynamic Programming",
+        "Code Optimization Strategies",
+      ],
+    },
+    {
+      title: "Computer Architecture",
+      icon: BookOpen,
+      gradient: "from-yellow-400 to-amber-500",
+      topics: [
+        "CPU Organization & Instruction Cycle",
+        "Memory Hierarchy & Cache",
+        "I/O Systems & Peripherals",
+        "Assembly Language Basics",
+        "Performance Metrics",
+      ],
+    },
+    {
+      title: "Networks & Communication",
+      icon: Layers,
+      gradient: "from-amber-500 to-red-500",
+      topics: [
+        "OSI & TCP/IP Models",
+        "Network Protocols & Standards",
+        "IP Addressing & Subnetting",
+        "Network Security Fundamentals",
+        "Wireless & Mobile Networks",
+      ],
+    },
+    {
+      title: "Past Paper Mastery",
+      icon: CheckCircle2,
+      gradient: "from-red-400 to-amber-400",
+      topics: [
+        "2015-2025 Past Papers Analysis",
+        "Common Question Patterns",
+        "Exam Strategy & Time Management",
+        "Mark Scheme Understanding",
+        "Revision Techniques",
+      ],
+    },
+  ];
+
+  const containerVariants: any = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.1,
+        delayChildren: 0.2,
+      },
+    },
+  };
+
+  const moduleVariants: any = {
+    hidden: { opacity: 0, y: 30, scale: 0.95 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      scale: 1,
+      transition: {
+        duration: 0.6,
+        ease: [0.22, 1, 0.36, 1],
+      },
+    },
+  };
+
+  return (
+    <section className="relative bg-slate-950 py-20 lg:py-32 overflow-hidden">
+      {/* Background Effects */}
+      <div className="absolute inset-0 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950" />
+
+      {/* Animated Gradient Orbs */}
+      <motion.div
+        className="absolute top-0 left-1/3 w-[500px] h-[500px] bg-gradient-to-br from-amber-500/10 to-transparent rounded-full blur-3xl"
+        animate={{
+          scale: [1, 1.2, 1],
+          x: [0, 100, 0],
+          opacity: [0.3, 0.5, 0.3],
+        }}
+        transition={{ duration: 15, repeat: Infinity, ease: "easeInOut" }}
+      />
+      <motion.div
+        className="absolute bottom-0 right-1/3 w-[500px] h-[500px] bg-gradient-to-br from-red-500/10 to-transparent rounded-full blur-3xl"
+        animate={{
+          scale: [1, 1.3, 1],
+          x: [0, -100, 0],
+          opacity: [0.2, 0.4, 0.2],
+        }}
+        transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
+      />
+
+      {/* Grid Pattern */}
+      <div
+        className="absolute inset-0 opacity-[0.02]"
+        style={{
+          backgroundImage: `linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)`,
+          backgroundSize: "50px 50px",
+        }}
+      />
+
+      {/* Floating Shapes */}
+      <motion.div
+        className="absolute top-1/4 right-[10%] w-40 h-40 border border-amber-500/10 rotate-45"
+        animate={{
+          rotate: [45, 135, 45],
+          scale: [1, 1.1, 1],
+        }}
+        transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+      />
+
+      {/* Content */}
+      <div className="relative z-10 container mx-auto px-6 lg:px-12">
+        <div className="max-w-5xl mx-auto">
+          {/* Section Header */}
+          <motion.div
+            className="mb-16 lg:mb-20 text-center"
+            initial={{ opacity: 0, y: -30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+          >
+            {/* Top Badge */}
+            <motion.div
+              className="inline-block mb-6"
+              initial={{ opacity: 0, scale: 0.8 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.6, delay: 0.1 }}
+            >
+              <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-amber-400/80 px-4 py-2 border border-amber-400/30 rounded-full bg-amber-500/5">
+                Complete Coverage
+              </span>
+            </motion.div>
+
+            {/* Main Title */}
+            <motion.h2
+              className="text-5xl lg:text-7xl font-black text-white tracking-tight leading-none mb-4"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.8, delay: 0.2 }}
+            >
+              <span className="bg-gradient-to-r from-white via-amber-100 to-amber-400 bg-clip-text text-transparent">
+                Syllabus
+              </span>{" "}
+              Snapshot
+            </motion.h2>
+
+            {/* Subtitle */}
+            <motion.p
+              className="text-lg lg:text-xl text-slate-400 max-w-2xl mx-auto font-medium"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.8, delay: 0.3 }}
+            >
+              Every topic you need to master for your A/L ICT exam
+            </motion.p>
+          </motion.div>
+
+          {/* Accordion Modules */}
+          <motion.div
+            className="space-y-4"
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.1 }}
+          >
+            {modules.map((module, index) => {
+              const Icon = module.icon;
+              const isExpanded = expandedModule === index;
+
+              return (
+                <motion.div
+                  key={index}
+                  variants={moduleVariants}
+                  className="group relative"
+                >
+                  {/* Module Card */}
+                  <motion.div
+                    className={`relative bg-slate-900/40 backdrop-blur-sm border rounded-2xl overflow-hidden transition-all duration-300 ${
+                      isExpanded
+                        ? "border-amber-500/50 bg-slate-900/60"
+                        : "border-slate-800/50 hover:border-slate-700/50"
+                    }`}
+                    whileHover={{ scale: isExpanded ? 1 : 1.01 }}
+                    transition={{ duration: 0.2 }}
+                  >
+                    {/* Header - Always Visible */}
+                    <button
+                      onClick={() =>
+                        setExpandedModule(isExpanded ? null : index)
+                      }
+                      className="w-full p-6 lg:p-8 flex items-center gap-6 text-left"
+                    >
+                      {/* Icon */}
+                      <motion.div
+                        className={`flex-shrink-0 w-14 h-14 lg:w-16 lg:h-16 rounded-xl bg-gradient-to-br ${module.gradient} flex items-center justify-center shadow-lg`}
+                        whileHover={{ rotate: [0, -10, 10, 0] }}
+                        transition={{ duration: 0.5 }}
+                      >
+                        <Icon
+                          className="w-7 h-7 lg:w-8 lg:h-8 text-slate-900"
+                          strokeWidth={2.5}
+                        />
+                      </motion.div>
+
+                      {/* Title */}
+                      <div className="flex-1">
+                        <h3 className="text-2xl lg:text-3xl font-black text-white tracking-tight">
+                          {module.title}
+                        </h3>
+                        <p className="text-sm lg:text-base text-slate-400 mt-1">
+                          {module.topics.length} key topics covered
+                        </p>
+                      </div>
+
+                      {/* Chevron */}
+                      <motion.div
+                        animate={{ rotate: isExpanded ? 180 : 0 }}
+                        transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+                        className="flex-shrink-0"
+                      >
+                        <ChevronDown
+                          className={`w-7 h-7 transition-colors duration-300 ${
+                            isExpanded ? "text-amber-400" : "text-slate-500"
+                          }`}
+                          strokeWidth={3}
+                        />
+                      </motion.div>
+                    </button>
+
+                    {/* Expandable Content */}
+                    <AnimatePresence>
+                      {isExpanded && (
+                        <motion.div
+                          initial={{ height: 0, opacity: 0 }}
+                          animate={{ height: "auto", opacity: 1 }}
+                          exit={{ height: 0, opacity: 0 }}
+                          transition={{
+                            duration: 0.4,
+                            ease: [0.22, 1, 0.36, 1],
+                          }}
+                          className="overflow-hidden"
+                        >
+                          <div className="px-6 lg:px-8 pb-6 lg:pb-8 pt-2">
+                            {/* Divider */}
+                            <motion.div
+                              className={`h-0.5 bg-gradient-to-r ${module.gradient} mb-6 rounded-full`}
+                              initial={{ scaleX: 0 }}
+                              animate={{ scaleX: 1 }}
+                              transition={{ duration: 0.5, delay: 0.1 }}
+                              style={{ transformOrigin: "left" }}
+                            />
+
+                            {/* Topics Checklist */}
+                            <div className="grid gap-3">
+                              {module.topics.map((topic, topicIndex) => (
+                                <motion.div
+                                  key={topicIndex}
+                                  initial={{ opacity: 0, x: -20 }}
+                                  animate={{ opacity: 1, x: 0 }}
+                                  transition={{
+                                    duration: 0.4,
+                                    delay: topicIndex * 0.05,
+                                  }}
+                                  className="flex items-start gap-4 group/item"
+                                >
+                                  {/* Checkmark */}
+                                  <motion.div
+                                    whileHover={{ scale: 1.2, rotate: 360 }}
+                                    transition={{ duration: 0.5 }}
+                                  >
+                                    <CheckCircle2
+                                      className={`w-6 h-6 flex-shrink-0 text-amber-400 mt-0.5`}
+                                      strokeWidth={2.5}
+                                    />
+                                  </motion.div>
+
+                                  {/* Topic Text */}
+                                  <span className="text-base lg:text-lg text-slate-300 group-hover/item:text-white transition-colors duration-200">
+                                    {topic}
+                                  </span>
+                                </motion.div>
+                              ))}
+                            </div>
+                          </div>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+
+                    {/* Accent Line */}
+                    <motion.div
+                      className={`absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r ${module.gradient}`}
+                      initial={{ scaleX: 0 }}
+                      animate={{ scaleX: isExpanded ? 1 : 0 }}
+                      transition={{ duration: 0.4 }}
+                      style={{ transformOrigin: "left" }}
+                    />
+                  </motion.div>
+
+                  {/* Glow Effect */}
+                  {isExpanded && (
+                    <motion.div
+                      className={`absolute inset-0 bg-gradient-to-r ${module.gradient} opacity-10 blur-xl rounded-2xl -z-10`}
+                      initial={{ opacity: 0 }}
+                      animate={{ opacity: 0.1 }}
+                      exit={{ opacity: 0 }}
+                      transition={{ duration: 0.3 }}
+                    />
+                  )}
+                </motion.div>
+              );
+            })}
+          </motion.div>
+
+          {/* Bottom Stats */}
+          <motion.div
+            className="mt-16 grid grid-cols-2 lg:grid-cols-4 gap-6"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.8, delay: 0.3 }}
+          >
+            {[
+              {
+                label: "Total Topics",
+                value: "25+",
+                gradient: "from-red-500 to-amber-500",
+              },
+              {
+                label: "Past Papers",
+                value: "10 Years",
+                gradient: "from-amber-500 to-yellow-400",
+              },
+              {
+                label: "Practice Tests",
+                value: "Weekly",
+                gradient: "from-yellow-400 to-amber-500",
+              },
+              {
+                label: "Coverage",
+                value: "100%",
+                gradient: "from-amber-500 to-red-500",
+              },
+            ].map((stat, index) => (
+              <motion.div
+                key={index}
+                className="text-center p-6 bg-slate-900/40 backdrop-blur-sm border border-slate-800/50 rounded-xl hover:border-amber-500/30 transition-colors duration-300"
+                whileHover={{ scale: 1.05, y: -5 }}
+                transition={{ type: "spring", stiffness: 300 }}
+              >
+                <div
+                  className={`text-3xl lg:text-4xl font-black bg-gradient-to-r ${stat.gradient} bg-clip-text text-transparent mb-2`}
+                >
+                  {stat.value}
+                </div>
+                <div className="text-sm lg:text-base text-slate-400 font-semibold uppercase tracking-wide">
+                  {stat.label}
+                </div>
+              </motion.div>
+            ))}
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default SyllabusCoverageSection;

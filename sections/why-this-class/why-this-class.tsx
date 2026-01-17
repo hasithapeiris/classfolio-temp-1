@@ -1,0 +1,316 @@
+"use client";
+
+import {
+  Users,
+  FileText,
+  MessageSquare,
+  Video,
+  Target,
+  Zap,
+} from "lucide-react";
+import { motion } from "framer-motion";
+
+const WhyThisClassSection = () => {
+  const benefits = [
+    {
+      icon: Users,
+      title: "Small Batch Attention",
+      description:
+        "Limited students per batch for personalized guidance and better focus",
+      gradient: "from-red-500 to-amber-500",
+      delay: 0.1,
+    },
+    {
+      icon: FileText,
+      title: "Weekly Model Papers",
+      description: "Regular practice tests designed to match A/L exam patterns",
+      gradient: "from-amber-500 to-yellow-400",
+      delay: 0.2,
+    },
+    {
+      icon: MessageSquare,
+      title: "Past Paper Discussions",
+      description:
+        "Comprehensive analysis of previous years' questions and answers",
+      gradient: "from-yellow-400 to-amber-500",
+      delay: 0.3,
+    },
+    {
+      icon: Video,
+      title: "Recorded Revisions",
+      description: "Access class recordings anytime for effective revision",
+      gradient: "from-amber-500 to-red-500",
+      delay: 0.4,
+    },
+    {
+      icon: Target,
+      title: "Individual Doubt Sessions",
+      description:
+        "One-on-one support to clear your specific doubts and concerns",
+      gradient: "from-red-400 to-amber-400",
+      delay: 0.5,
+    },
+  ];
+
+  const containerVariants: any = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.15,
+        delayChildren: 0.2,
+      },
+    },
+  };
+
+  const itemVariants: any = {
+    hidden: { opacity: 0, x: -40, scale: 0.95 },
+    visible: {
+      opacity: 1,
+      x: 0,
+      scale: 1,
+      transition: {
+        duration: 0.6,
+        ease: [0.22, 1, 0.36, 1],
+      },
+    },
+  };
+
+  return (
+    <section className="relative bg-slate-950 py-20 lg:py-32 overflow-hidden">
+      {/* Animated Background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-red-950/30" />
+
+      {/* Floating Gradient Orbs */}
+      <motion.div
+        className="absolute top-1/4 right-0 w-96 h-96 bg-gradient-to-br from-amber-500/10 to-transparent rounded-full blur-3xl"
+        animate={{
+          scale: [1, 1.3, 1],
+          opacity: [0.3, 0.5, 0.3],
+          x: [0, 50, 0],
+        }}
+        transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
+      />
+      <motion.div
+        className="absolute bottom-1/4 left-0 w-96 h-96 bg-gradient-to-br from-red-500/10 to-transparent rounded-full blur-3xl"
+        animate={{
+          scale: [1, 1.4, 1],
+          opacity: [0.2, 0.4, 0.2],
+          x: [0, -50, 0],
+        }}
+        transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
+      />
+
+      {/* Grid Pattern */}
+      <div
+        className="absolute inset-0 opacity-[0.03]"
+        style={{
+          backgroundImage: `linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)`,
+          backgroundSize: "60px 60px",
+        }}
+      />
+
+      {/* Geometric Accent */}
+      <motion.div
+        className="absolute top-20 left-[5%] w-64 h-64 border-2 border-amber-500/10 rounded-full"
+        animate={{
+          rotate: [0, 180, 360],
+          scale: [1, 1.1, 1],
+        }}
+        transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+      />
+
+      {/* Content */}
+      <div className="relative z-10 container mx-auto px-6 lg:px-12">
+        <div className="max-w-6xl mx-auto">
+          {/* Section Header */}
+          <motion.div
+            className="mb-16 lg:mb-20"
+            initial={{ opacity: 0, y: -30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.3 }}
+            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+          >
+            {/* Top Badge */}
+            <motion.div
+              className="flex items-center gap-3 mb-6"
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.6, delay: 0.1 }}
+            >
+              <motion.div
+                className="h-1 w-12 bg-gradient-to-r from-amber-400 to-transparent rounded-full"
+                initial={{ scaleX: 0 }}
+                whileInView={{ scaleX: 1 }}
+                viewport={{ once: true, amount: 0.3 }}
+                transition={{ duration: 0.8, delay: 0.2 }}
+                style={{ transformOrigin: "left" }}
+              />
+              <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-amber-400/80">
+                What Makes Us Different
+              </span>
+            </motion.div>
+
+            {/* Main Title */}
+            <motion.h2
+              className="text-5xl lg:text-7xl font-black text-white tracking-tight leading-none mb-4"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.8, delay: 0.3 }}
+            >
+              Why{" "}
+              <span className="bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 bg-clip-text text-transparent">
+                This Class?
+              </span>
+            </motion.h2>
+
+            {/* Subtitle */}
+            <motion.p
+              className="text-lg lg:text-xl text-slate-400 max-w-2xl font-medium"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.3 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+            >
+              Comprehensive support designed to maximize your A/L success
+            </motion.p>
+          </motion.div>
+
+          {/* Benefits List */}
+          <motion.div
+            className="space-y-6"
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
+          >
+            {benefits.map((benefit, index) => {
+              const Icon = benefit.icon;
+              return (
+                <motion.div
+                  key={index}
+                  variants={itemVariants}
+                  className="group relative"
+                  whileHover={{ x: 10 }}
+                  transition={{ type: "spring", stiffness: 300, damping: 20 }}
+                >
+                  <div className="relative flex items-start gap-6 lg:gap-8 bg-slate-900/40 backdrop-blur-sm border border-slate-800/50 rounded-2xl p-6 lg:p-8 overflow-hidden transition-all duration-300 group-hover:bg-slate-900/60 group-hover:border-amber-500/30">
+                    {/* Hover Glow */}
+                    <motion.div
+                      className={`absolute inset-0 bg-gradient-to-r ${benefit.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-300`}
+                    />
+
+                    {/* Side Accent Bar */}
+                    <motion.div
+                      className={`absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b ${benefit.gradient} opacity-0 group-hover:opacity-100`}
+                      initial={{ scaleY: 0 }}
+                      whileHover={{ scaleY: 1 }}
+                      transition={{ duration: 0.3 }}
+                      style={{ transformOrigin: "top" }}
+                    />
+
+                    {/* Icon Container */}
+                    <motion.div
+                      className={`flex-shrink-0 w-16 h-16 lg:w-20 lg:h-20 rounded-xl lg:rounded-2xl bg-gradient-to-br ${benefit.gradient} flex items-center justify-center shadow-lg relative z-10`}
+                      whileHover={{
+                        scale: 1.1,
+                        rotate: [0, -5, 5, 0],
+                      }}
+                      transition={{ duration: 0.4 }}
+                    >
+                      <Icon
+                        className="w-8 h-8 lg:w-10 lg:h-10 text-slate-900"
+                        strokeWidth={2.5}
+                      />
+
+                      {/* Icon Glow */}
+                      <motion.div
+                        className={`absolute inset-0 bg-gradient-to-br ${benefit.gradient} rounded-xl lg:rounded-2xl blur-lg opacity-0 group-hover:opacity-50`}
+                        initial={{ opacity: 0 }}
+                        whileHover={{ opacity: 0.5 }}
+                        transition={{ duration: 0.3 }}
+                      />
+                    </motion.div>
+
+                    {/* Content */}
+                    <div className="flex-1 relative z-10">
+                      <h3 className="text-2xl lg:text-3xl font-black text-white mb-2 tracking-tight">
+                        {benefit.title}
+                      </h3>
+                      <p className="text-base lg:text-lg text-slate-400 leading-relaxed">
+                        {benefit.description}
+                      </p>
+                    </div>
+
+                    {/* Arrow Indicator */}
+                    <motion.div
+                      className="flex-shrink-0 relative z-10"
+                      initial={{ x: 0, opacity: 0.5 }}
+                      whileHover={{ x: 5, opacity: 1 }}
+                      transition={{ duration: 0.3 }}
+                    >
+                      <Zap className="w-6 h-6 lg:w-8 lg:h-8 text-amber-400/50 group-hover:text-amber-400" />
+                    </motion.div>
+
+                    {/* Bottom Highlight */}
+                    <motion.div
+                      className={`absolute bottom-0 left-0 right-0 h-0.5 bg-gradient-to-r ${benefit.gradient} opacity-0 group-hover:opacity-100`}
+                      initial={{ scaleX: 0 }}
+                      whileHover={{ scaleX: 1 }}
+                      transition={{ duration: 0.4 }}
+                      style={{ transformOrigin: "left" }}
+                    />
+                  </div>
+
+                  {/* Outer Glow Effect */}
+                  <motion.div
+                    className={`absolute inset-0 bg-gradient-to-r ${benefit.gradient} opacity-0 group-hover:opacity-10 blur-xl rounded-2xl -z-10`}
+                    initial={{ opacity: 0 }}
+                    whileHover={{ opacity: 0.1 }}
+                    transition={{ duration: 0.3 }}
+                  />
+                </motion.div>
+              );
+            })}
+          </motion.div>
+
+          {/* Bottom CTA Accent */}
+          <motion.div
+            className="mt-16 text-center"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.8, delay: 0.3 }}
+          >
+            <motion.div
+              className="inline-flex items-center gap-3 px-6 py-3 border border-amber-400/30 rounded-full bg-amber-500/5"
+              whileHover={{
+                scale: 1.05,
+                borderColor: "rgba(251, 191, 36, 0.5)",
+              }}
+              transition={{ type: "spring", stiffness: 300 }}
+            >
+              <div className="flex items-center gap-2">
+                <motion.div
+                  className="w-2 h-2 rounded-full bg-amber-400"
+                  animate={{
+                    scale: [1, 1.5, 1],
+                    opacity: [1, 0.5, 1],
+                  }}
+                  transition={{ duration: 2, repeat: Infinity }}
+                />
+                <span className="text-amber-400 font-bold text-sm lg:text-base uppercase tracking-wider">
+                  Excellence in Every Class
+                </span>
+              </div>
+            </motion.div>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default WhyThisClassSection;
