@@ -1,5 +1,6 @@
 import ClassScheduleSection from "@/sections/class-schedule/class-schedule";
 import CTASection from "@/sections/cta/cts";
+import CTAFooterSection from "@/sections/footer/footer";
 import HeroSection from "@/sections/hero/hero-1";
 import KeyDetailsStrip from "@/sections/key-details-strip/key-details-strip-1";
 import LocationOnlineSection from "@/sections/location/location";
@@ -20,6 +21,7 @@ const Index = () => {
       <CTASection />
       <TeacherProfileSection />
       <LocationOnlineSection />
+      <CTAFooterSection />
     </main>
   );
 };

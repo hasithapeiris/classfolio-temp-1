@@ -25,9 +25,9 @@ const fmMalithi = localFont({
   weight: "100 900",
 });
 
-const apex = localFont({
-  src: "./fonts/Apex_025.ttf",
-  variable: "--font-apex",
+const mahee = localFont({
+  src: "./fonts/mahee.ttf",
+  variable: "--font-mahee",
   weight: "100 900",
 });
 
@@ -44,7 +44,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${outfit.variable} ${inter.variable} ${fmBasuru.variable} ${fmMalithi.variable} ${apex.variable}`}
+      className={`${outfit.variable} ${inter.variable} ${fmBasuru.variable} ${fmMalithi.variable} ${mahee.variable}`}
     >
       <body className="antialiased">{children}</body>
     </html>

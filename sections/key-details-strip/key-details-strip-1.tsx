@@ -120,20 +120,20 @@ const KeyDetailsStrip = () => {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-amber-400/80 px-4 py-2 border border-amber-400/30 rounded-full bg-amber-500/5">
+            <span className="text-sm lg:text-base font-bold font-fm-malithi uppercase tracking-widest text-amber-400/80 px-4 py-2 border border-amber-400/30 rounded-full bg-amber-500/5">
               Course Information
             </span>
           </motion.div>
 
           <motion.h2
-            className="text-4xl lg:text-6xl font-black text-white tracking-tight"
+            className="text-4xl lg:text-6xl font-fm-basuru font-black text-white tracking-tight"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, delay: 0.3 }}
           >
             <span className="bg-gradient-to-r from-white via-amber-100 to-amber-400 bg-clip-text text-transparent">
-              Key Details
+              m%Odk úia;r
             </span>
           </motion.h2>
         </motion.div>
