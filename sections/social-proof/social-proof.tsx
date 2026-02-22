@@ -9,19 +9,19 @@ const SocialProofSection = () => {
       stat: "85%",
       label: "A & B Passes",
       description: "2025 A/L Batch",
-      gradient: "from-amber-400 to-yellow-500",
+      gradient: "from-brand-amber-400 to-brand-yellow-500",
     },
     {
       stat: "120+",
       label: "Students Taught",
       description: "Since 2020",
-      gradient: "from-red-400 to-amber-400",
+      gradient: "from-brand-red-400 to-brand-amber-400",
     },
     {
       stat: "4.8/5",
       label: "Average Rating",
       description: "Student Feedback",
-      gradient: "from-yellow-400 to-amber-500",
+      gradient: "from-brand-yellow-400 to-brand-amber-500",
     },
   ];
 
@@ -80,13 +80,13 @@ const SocialProofSection = () => {
   };
 
   return (
-    <section className="relative bg-slate-950 py-20 lg:py-32 overflow-hidden">
+    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden">
       {/* Background Effects */}
-      <div className="absolute inset-0 bg-gradient-to-b from-slate-950 via-red-950/20 to-slate-950" />
+      <div className="absolute inset-0 bg-gradient-to-b from-theme-bg via-brand-red-950/20 to-theme-bg" />
 
       {/* Animated Background Orbs */}
       <motion.div
-        className="absolute top-1/4 left-0 w-[600px] h-[600px] bg-gradient-to-br from-amber-500/10 to-transparent rounded-full blur-3xl"
+        className="absolute top-1/4 left-0 w-[600px] h-[600px] bg-gradient-to-br from-brand-amber-500/10 to-transparent rounded-full blur-3xl"
         animate={{
           scale: [1, 1.2, 1],
           opacity: [0.2, 0.4, 0.2],
@@ -94,7 +94,7 @@ const SocialProofSection = () => {
         transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
       />
       <motion.div
-        className="absolute bottom-1/4 right-0 w-[600px] h-[600px] bg-gradient-to-br from-red-500/10 to-transparent rounded-full blur-3xl"
+        className="absolute bottom-1/4 right-0 w-[600px] h-[600px] bg-gradient-to-br from-brand-red-500/10 to-transparent rounded-full blur-3xl"
         animate={{
           scale: [1, 1.3, 1],
           opacity: [0.2, 0.3, 0.2],
@@ -130,7 +130,7 @@ const SocialProofSection = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.6, delay: 0.1 }}
             >
-              <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-amber-400/80 px-4 py-2 border border-amber-400/30 rounded-full bg-amber-500/5">
+              <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-brand-amber-400/80 px-4 py-2 border border-brand-amber-400/30 rounded-full bg-brand-amber-500/5">
                 Proven Track Record
               </span>
             </motion.div>
@@ -143,7 +143,7 @@ const SocialProofSection = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.8, delay: 0.2 }}
             >
-              <span className="bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-brand-amber-400 via-brand-yellow-400 to-brand-amber-500 bg-clip-text text-transparent">
                 Results
               </span>{" "}
               That Speak
@@ -151,7 +151,7 @@ const SocialProofSection = () => {
 
             {/* Subtitle */}
             <motion.p
-              className="text-lg lg:text-xl text-slate-400 max-w-2xl mx-auto font-medium"
+              className="text-lg lg:text-xl text-theme-muted max-w-2xl mx-auto font-medium"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
@@ -178,7 +178,7 @@ const SocialProofSection = () => {
                 transition={{ type: "spring", stiffness: 300 }}
               >
                 {/* Card */}
-                <div className="relative bg-slate-900/50 backdrop-blur-sm border border-slate-800/50 rounded-2xl p-8 lg:p-10 text-center overflow-hidden group-hover:bg-slate-900/70 group-hover:border-amber-500/30 transition-all duration-300">
+                <div className="relative bg-theme-surface/50 backdrop-blur-sm border border-theme-surface-2/50 rounded-2xl p-8 lg:p-10 text-center overflow-hidden group-hover:bg-theme-surface/70 group-hover:border-brand-amber-500/30 transition-all duration-300">
                   {/* Background Glow */}
                   <motion.div
                     className={`absolute inset-0 bg-gradient-to-br ${result.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-300`}
@@ -194,7 +194,7 @@ const SocialProofSection = () => {
                       className={`p-4 rounded-xl bg-gradient-to-br ${result.gradient}`}
                     >
                       <Award
-                        className="w-8 h-8 text-slate-900"
+                        className="w-8 h-8 text-theme-surface"
                         strokeWidth={2.5}
                       />
                     </div>
@@ -217,7 +217,7 @@ const SocialProofSection = () => {
                   </h3>
 
                   {/* Description */}
-                  <p className="text-sm lg:text-base text-slate-400 font-medium">
+                  <p className="text-sm lg:text-base text-theme-muted font-medium">
                     {result.description}
                   </p>
 
@@ -252,11 +252,11 @@ const SocialProofSection = () => {
           >
             <h3 className="text-3xl lg:text-4xl font-black text-white mb-2">
               Student{" "}
-              <span className="bg-gradient-to-r from-amber-400 to-yellow-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-brand-amber-400 to-brand-yellow-400 bg-clip-text text-transparent">
                 Testimonials
               </span>
             </h3>
-            <p className="text-slate-400">Hear from our successful students</p>
+            <p className="text-theme-muted">Hear from our successful students</p>
           </motion.div>
 
           {/* Testimonials Grid */}
@@ -276,11 +276,11 @@ const SocialProofSection = () => {
                 transition={{ duration: 0.3 }}
               >
                 {/* Card */}
-                <div className="relative bg-slate-900/40 backdrop-blur-sm border border-slate-800/50 rounded-2xl p-6 lg:p-8 overflow-hidden group-hover:bg-slate-900/60 group-hover:border-amber-500/20 transition-all duration-300">
+                <div className="relative bg-theme-surface/40 backdrop-blur-sm border border-theme-surface-2/50 rounded-2xl p-6 lg:p-8 overflow-hidden group-hover:bg-theme-surface/60 group-hover:border-brand-amber-500/20 transition-all duration-300">
                   {/* Quote Icon */}
                   <div className="absolute top-6 right-6 opacity-10 group-hover:opacity-20 transition-opacity duration-300">
                     <Quote
-                      className="w-16 h-16 text-amber-400"
+                      className="w-16 h-16 text-brand-amber-400"
                       strokeWidth={1.5}
                     />
                   </div>
@@ -295,18 +295,18 @@ const SocialProofSection = () => {
                         viewport={{ once: true }}
                         transition={{ duration: 0.3, delay: i * 0.05 }}
                       >
-                        <Star className="w-5 h-5 fill-amber-400 text-amber-400" />
+                        <Star className="w-5 h-5 fill-brand-amber-400 text-brand-amber-400" />
                       </motion.div>
                     ))}
                   </div>
 
                   {/* Quote */}
-                  <p className="text-slate-300 text-base lg:text-lg leading-relaxed mb-6 relative z-10">
+                  <p className="text-theme-body text-base lg:text-lg leading-relaxed mb-6 relative z-10">
                     "{testimonial.quote}"
                   </p>
 
                   {/* Divider */}
-                  <div className="h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent mb-4" />
+                  <div className="h-px bg-gradient-to-r from-transparent via-theme-border to-transparent mb-4" />
 
                   {/* Student Info */}
                   <div className="flex items-start justify-between gap-4">
@@ -314,12 +314,12 @@ const SocialProofSection = () => {
                       <h4 className="text-white font-bold text-lg mb-1">
                         {testimonial.name}
                       </h4>
-                      <p className="text-slate-400 text-sm mb-1">
+                      <p className="text-theme-muted text-sm mb-1">
                         {testimonial.school}
                       </p>
                     </div>
                     <div className="flex-shrink-0">
-                      <span className="inline-block px-3 py-1 bg-gradient-to-r from-amber-400/20 to-yellow-400/20 border border-amber-400/30 rounded-full text-amber-400 text-xs font-bold">
+                      <span className="inline-block px-3 py-1 bg-gradient-to-r from-brand-amber-400/20 to-brand-yellow-400/20 border border-brand-amber-400/30 rounded-full text-brand-amber-400 text-xs font-bold">
                         {testimonial.grade}
                       </span>
                     </div>
@@ -327,7 +327,7 @@ const SocialProofSection = () => {
 
                   {/* Hover Accent */}
                   <motion.div
-                    className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-400 to-yellow-400 opacity-0 group-hover:opacity-100"
+                    className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-brand-amber-400 to-brand-yellow-400 opacity-0 group-hover:opacity-100"
                     initial={{ scaleX: 0 }}
                     whileHover={{ scaleX: 1 }}
                     transition={{ duration: 0.3 }}
@@ -346,9 +346,9 @@ const SocialProofSection = () => {
             viewport={{ once: true, amount: 0.5 }}
             transition={{ duration: 0.8, delay: 0.3 }}
           >
-            <div className="inline-flex items-center gap-3 px-6 py-4 bg-slate-900/50 backdrop-blur-sm border border-amber-400/30 rounded-full">
+            <div className="inline-flex items-center gap-3 px-6 py-4 bg-theme-surface/50 backdrop-blur-sm border border-brand-amber-400/30 rounded-full">
               <TrendingUp
-                className="w-5 h-5 text-amber-400"
+                className="w-5 h-5 text-brand-amber-400"
                 strokeWidth={2.5}
               />
               <span className="text-white font-bold text-sm lg:text-base">
@@ -358,7 +358,7 @@ const SocialProofSection = () => {
                 {[...Array(3)].map((_, i) => (
                   <motion.div
                     key={i}
-                    className="w-2 h-2 rounded-full bg-amber-400"
+                    className="w-2 h-2 rounded-full bg-brand-amber-400"
                     animate={{
                       scale: [1, 1.5, 1],
                       opacity: [0.5, 1, 0.5],
@@ -380,3 +380,4 @@ const SocialProofSection = () => {
 };
 
 export default SocialProofSection;
+

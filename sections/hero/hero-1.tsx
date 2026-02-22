@@ -54,10 +54,10 @@ const HeroSection = () => {
   };
 
   return (
-    <section className="relative min-h-screen overflow-hidden bg-slate-950">
+    <section className="relative min-h-screen overflow-hidden bg-theme-bg">
       {/* Animated Background Gradient */}
       <motion.div
-        className="absolute inset-0 bg-gradient-to-br from-red-950 via-slate-900 to-slate-950"
+        className="absolute inset-0 bg-gradient-to-br from-brand-red-950 via-theme-surface to-theme-bg"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 1 }}
@@ -92,7 +92,7 @@ const HeroSection = () => {
       {/* Floating Geometric Shapes */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
-          className="absolute top-20 left-[10%] w-72 h-72 border border-amber-500/20 rounded-full"
+          className="absolute top-20 left-[10%] w-72 h-72 border border-brand-amber-500/20 rounded-full"
           animate={{
             scale: [1, 1.1, 1],
             rotate: [0, 90, 0],
@@ -101,7 +101,7 @@ const HeroSection = () => {
           transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
         />
         <motion.div
-          className="absolute bottom-20 right-[15%] w-96 h-96 border-2 border-red-500/10 rounded-full"
+          className="absolute bottom-20 right-[15%] w-96 h-96 border-2 border-brand-red-500/10 rounded-full"
           animate={{
             scale: [1, 1.15, 1],
             rotate: [0, -90, 0],
@@ -109,7 +109,7 @@ const HeroSection = () => {
           transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
         />
         <motion.div
-          className="absolute top-1/2 right-[10%] w-32 h-32 bg-gradient-to-br from-amber-400/10 to-transparent rotate-45 blur-xl"
+          className="absolute top-1/2 right-[10%] w-32 h-32 bg-gradient-to-br from-brand-amber-400/10 to-transparent rotate-45 blur-xl"
           animate={{
             y: [0, -20, 0],
             opacity: [0.3, 0.5, 0.3],
@@ -117,7 +117,7 @@ const HeroSection = () => {
           transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
         />
         <motion.div
-          className="absolute bottom-1/3 left-[5%] w-48 h-48 bg-gradient-to-br from-red-500/10 to-transparent rounded-full blur-2xl"
+          className="absolute bottom-1/3 left-[5%] w-48 h-48 bg-gradient-to-br from-brand-red-500/10 to-transparent rounded-full blur-2xl"
           animate={{
             scale: [1, 1.3, 1],
             opacity: [0.2, 0.4, 0.2],
@@ -144,7 +144,7 @@ const HeroSection = () => {
                   whileHover={{ scale: 1.05 }}
                   transition={{ type: "spring", stiffness: 400, damping: 10 }}
                 >
-                  <span className="text-4xl lg:text-5xl text-amber-400 font-bold uppercase tracking-tighter bg-gradient-to-r from-red-500/20 via-amber-500/20 to-red-500/20 border border-amber-400/30">
+                  <span className="text-4xl lg:text-5xl text-brand-amber-400 font-bold uppercase tracking-tighter bg-gradient-to-r from-brand-red-500/20 via-brand-amber-500/20 to-brand-red-500/20 border border-brand-amber-400/30">
                     Information & Communication Technology
                   </span>
                 </motion.div>
@@ -164,7 +164,7 @@ const HeroSection = () => {
                     ease: [0.22, 1, 0.36, 1],
                   }}
                 >
-                  <span className="bg-gradient-to-br from-white via-amber-100 to-amber-400 bg-clip-text text-transparent drop-shadow-2xl">
+                  <span className="bg-gradient-to-br from-white via-brand-amber-100 to-brand-amber-400 bg-clip-text text-transparent drop-shadow-2xl">
                     2026
                   </span>
                 </motion.h1>
@@ -174,11 +174,11 @@ const HeroSection = () => {
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.8, delay: 0.6 }}
                 >
-                  <span className="text-6xl lg:text-7xl font-black bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 bg-clip-text text-transparent">
+                  <span className="text-6xl lg:text-7xl font-black bg-gradient-to-r from-brand-amber-400 via-brand-yellow-400 to-brand-amber-500 bg-clip-text text-transparent">
                     A/L
                   </span>
                   <motion.div
-                    className="h-2 w-32 bg-gradient-to-r from-amber-400 to-transparent rounded-full"
+                    className="h-2 w-32 bg-gradient-to-r from-brand-amber-400 to-transparent rounded-full"
                     initial={{ scaleX: 0 }}
                     animate={{ scaleX: 1 }}
                     transition={{ duration: 0.8, delay: 0.8 }}
@@ -197,7 +197,7 @@ const HeroSection = () => {
                 >
                   REVISION
                   <motion.span
-                    className="block bg-gradient-to-r from-red-400 via-amber-400 to-yellow-400 bg-clip-text text-transparent"
+                    className="block bg-gradient-to-r from-brand-red-400 via-brand-amber-400 to-brand-yellow-400 bg-clip-text text-transparent"
                     initial={{ opacity: 0, x: -30 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.7, delay: 1.1 }}
@@ -219,11 +219,11 @@ const HeroSection = () => {
               >
                 <h3 className="flex items-end gap-0 lg:gap-3 flex-wrap font-fm-basuru text-8xl lg:text-[8rem] font-bold text-white mb-2">
                   rúÿ
-                  <span className="text-amber-400 text-5xl lg:text-7xl">
+                  <span className="text-brand-amber-400 text-5xl lg:text-7xl">
                     nKavdrkdhl
                   </span>
                 </h3>
-                <p className="font-fm-malithi text-red-400 font-semibold text-lg lg:text-xl">
+                <p className="font-fm-malithi text-brand-red-400 font-semibold text-lg lg:text-xl">
                   ysf;k foa fjkakE" fjk foa ys;d.kak nE'
                 </p>
               </motion.div>
@@ -254,7 +254,7 @@ const HeroSection = () => {
 
       {/* Bottom Glow Effect */}
       <motion.div
-        className="absolute bottom-0 left-0 right-0 h-48 bg-gradient-to-t from-amber-500/5 via-transparent to-transparent pointer-events-none"
+        className="absolute bottom-0 left-0 right-0 h-48 bg-gradient-to-t from-brand-amber-500/5 via-transparent to-transparent pointer-events-none"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 1.5, delay: 1 }}
@@ -268,7 +268,7 @@ const HeroSection = () => {
         <motion.a
           href="https://wa.me/94701770040"
           target="_blank"
-          className="group relative overflow-hidden px-8 py-4 bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 text-slate-900 font-black text-lg rounded-full shadow-2xl shadow-amber-500/50 flex items-center gap-3"
+          className="group relative overflow-hidden px-8 py-4 bg-gradient-to-r from-brand-amber-400 via-brand-yellow-400 to-brand-amber-500 text-theme-surface font-black text-lg rounded-full shadow-2xl shadow-brand-amber-500/50 flex items-center gap-3"
           whileHover={{
             scale: 1.05,
             boxShadow: "0 25px 50px -12px rgba(251, 191, 36, 0.7)",
@@ -277,7 +277,7 @@ const HeroSection = () => {
           transition={{ type: "spring", stiffness: 400, damping: 17 }}
         >
           <motion.div
-            className="absolute inset-0 bg-gradient-to-r from-amber-300 to-yellow-300"
+            className="absolute inset-0 bg-gradient-to-r from-brand-amber-300 to-brand-yellow-300"
             initial={{ x: "-100%" }}
             whileHover={{ x: 0 }}
             transition={{ duration: 0.3 }}
@@ -299,3 +299,4 @@ const HeroSection = () => {
 };
 
 export default HeroSection;
+

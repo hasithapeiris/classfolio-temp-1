@@ -3,9 +3,41 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  --theme-bg: #020617;
+  --theme-surface: #0f172a;
+  --theme-surface-2: #1e293b;
+  --theme-border: #334155;
+  --theme-muted-2: #64748b;
+  --theme-muted: #94a3b8;
+  --theme-body: #cbd5e1;
+
+  --brand-red-950: #450a0a;
+  --brand-red-500: #ef4444;
+  --brand-red-400: #f87171;
+
+  --brand-amber-950: #451a03;
+  --brand-amber-500: #f59e0b;
+  --brand-amber-400: #fbbf24;
+  --brand-amber-300: #fcd34d;
+  --brand-amber-100: #fef3c7;
+
+  --brand-yellow-500: #eab308;
+  --brand-yellow-400: #facc15;
+  --brand-yellow-300: #fde047;
+
+  --brand-green-700: #15803d;
+  --brand-green-600: #16a34a;
+  --brand-green-500: #22c55e;
+  --brand-green-400: #4ade80;
+
+  --brand-emerald-500: #10b981;
+  --brand-emerald-400: #34d399;
+
+  --brand-blue-400: #60a5fa;
 }
 
-@theme inline {
+@theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-inter);
@@ -13,6 +45,38 @@
   --font-fm-basuru: var(--font-fm-basuru);
   --font-fm-malithi: var(--font-fm-malithi);
   --font-mahee: var(--font-mahee);
+
+  --color-theme-bg: #020617;
+  --color-theme-surface: #0f172a;
+  --color-theme-surface-2: #1e293b;
+  --color-theme-border: #334155;
+  --color-theme-muted-2: #64748b;
+  --color-theme-muted: #94a3b8;
+  --color-theme-body: #cbd5e1;
+
+  --color-brand-red-950: #450a0a;
+  --color-brand-red-500: #ef4444;
+  --color-brand-red-400: #f87171;
+
+  --color-brand-amber-950: #451a03;
+  --color-brand-amber-500: #f59e0b;
+  --color-brand-amber-400: #fbbf24;
+  --color-brand-amber-300: #fcd34d;
+  --color-brand-amber-100: #fef3c7;
+
+  --color-brand-yellow-500: #eab308;
+  --color-brand-yellow-400: #facc15;
+  --color-brand-yellow-300: #fde047;
+
+  --color-brand-green-700: #15803d;
+  --color-brand-green-600: #16a34a;
+  --color-brand-green-500: #22c55e;
+  --color-brand-green-400: #4ade80;
+
+  --color-brand-emerald-500: #10b981;
+  --color-brand-emerald-400: #34d399;
+
+  --color-brand-blue-400: #60a5fa;
 }
 
 @media (prefers-color-scheme: dark) {

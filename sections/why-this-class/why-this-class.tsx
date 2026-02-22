@@ -17,14 +17,14 @@ const WhyThisClassSection = () => {
       title: "Small Batch Attention",
       description:
         "Limited students per batch for personalized guidance and better focus",
-      gradient: "from-red-500 to-amber-500",
+      gradient: "from-brand-red-500 to-brand-amber-500",
       delay: 0.1,
     },
     {
       icon: FileText,
       title: "Weekly Model Papers",
       description: "Regular practice tests designed to match A/L exam patterns",
-      gradient: "from-amber-500 to-yellow-400",
+      gradient: "from-brand-amber-500 to-brand-yellow-400",
       delay: 0.2,
     },
     {
@@ -32,14 +32,14 @@ const WhyThisClassSection = () => {
       title: "Past Paper Discussions",
       description:
         "Comprehensive analysis of previous years' questions and answers",
-      gradient: "from-yellow-400 to-amber-500",
+      gradient: "from-brand-yellow-400 to-brand-amber-500",
       delay: 0.3,
     },
     {
       icon: Video,
       title: "Recorded Revisions",
       description: "Access class recordings anytime for effective revision",
-      gradient: "from-amber-500 to-red-500",
+      gradient: "from-brand-amber-500 to-brand-red-500",
       delay: 0.4,
     },
     {
@@ -47,7 +47,7 @@ const WhyThisClassSection = () => {
       title: "Individual Doubt Sessions",
       description:
         "One-on-one support to clear your specific doubts and concerns",
-      gradient: "from-red-400 to-amber-400",
+      gradient: "from-brand-red-400 to-brand-amber-400",
       delay: 0.5,
     },
   ];
@@ -77,13 +77,13 @@ const WhyThisClassSection = () => {
   };
 
   return (
-    <section className="relative bg-slate-950 py-20 lg:py-32 overflow-hidden">
+    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden">
       {/* Animated Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-slate-900 to-red-950/30" />
+      <div className="absolute inset-0 bg-gradient-to-br from-theme-bg via-theme-surface to-brand-red-950/30" />
 
       {/* Floating Gradient Orbs */}
       <motion.div
-        className="absolute top-1/4 right-0 w-96 h-96 bg-gradient-to-br from-amber-500/10 to-transparent rounded-full blur-3xl"
+        className="absolute top-1/4 right-0 w-96 h-96 bg-gradient-to-br from-brand-amber-500/10 to-transparent rounded-full blur-3xl"
         animate={{
           scale: [1, 1.3, 1],
           opacity: [0.3, 0.5, 0.3],
@@ -92,7 +92,7 @@ const WhyThisClassSection = () => {
         transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
       />
       <motion.div
-        className="absolute bottom-1/4 left-0 w-96 h-96 bg-gradient-to-br from-red-500/10 to-transparent rounded-full blur-3xl"
+        className="absolute bottom-1/4 left-0 w-96 h-96 bg-gradient-to-br from-brand-red-500/10 to-transparent rounded-full blur-3xl"
         animate={{
           scale: [1, 1.4, 1],
           opacity: [0.2, 0.4, 0.2],
@@ -112,7 +112,7 @@ const WhyThisClassSection = () => {
 
       {/* Geometric Accent */}
       <motion.div
-        className="absolute top-20 left-[5%] w-64 h-64 border-2 border-amber-500/10 rounded-full"
+        className="absolute top-20 left-[5%] w-64 h-64 border-2 border-brand-amber-500/10 rounded-full"
         animate={{
           rotate: [0, 180, 360],
           scale: [1, 1.1, 1],
@@ -140,14 +140,14 @@ const WhyThisClassSection = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
             >
               <motion.div
-                className="h-1 w-12 bg-gradient-to-r from-amber-400 to-transparent rounded-full"
+                className="h-1 w-12 bg-gradient-to-r from-brand-amber-400 to-transparent rounded-full"
                 initial={{ scaleX: 0 }}
                 whileInView={{ scaleX: 1 }}
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.8, delay: 0.2 }}
                 style={{ transformOrigin: "left" }}
               />
-              <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-amber-400/80">
+              <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-brand-amber-400/80">
                 What Makes Us Different
               </span>
             </motion.div>
@@ -161,14 +161,14 @@ const WhyThisClassSection = () => {
               transition={{ duration: 0.8, delay: 0.3 }}
             >
               Why{" "}
-              <span className="bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-brand-amber-400 via-brand-yellow-400 to-brand-amber-500 bg-clip-text text-transparent">
                 This Class?
               </span>
             </motion.h2>
 
             {/* Subtitle */}
             <motion.p
-              className="text-lg lg:text-xl text-slate-400 max-w-2xl font-medium"
+              className="text-lg lg:text-xl text-theme-muted max-w-2xl font-medium"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
@@ -196,7 +196,7 @@ const WhyThisClassSection = () => {
                   whileHover={{ x: 10 }}
                   transition={{ type: "spring", stiffness: 300, damping: 20 }}
                 >
-                  <div className="relative flex items-start gap-6 lg:gap-8 bg-slate-900/40 backdrop-blur-sm border border-slate-800/50 rounded-2xl p-6 lg:p-8 overflow-hidden transition-all duration-300 group-hover:bg-slate-900/60 group-hover:border-amber-500/30">
+                  <div className="relative flex items-start gap-6 lg:gap-8 bg-theme-surface/40 backdrop-blur-sm border border-theme-surface-2/50 rounded-2xl p-6 lg:p-8 overflow-hidden transition-all duration-300 group-hover:bg-theme-surface/60 group-hover:border-brand-amber-500/30">
                     {/* Hover Glow */}
                     <motion.div
                       className={`absolute inset-0 bg-gradient-to-r ${benefit.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-300`}
@@ -221,7 +221,7 @@ const WhyThisClassSection = () => {
                       transition={{ duration: 0.4 }}
                     >
                       <Icon
-                        className="w-8 h-8 lg:w-10 lg:h-10 text-slate-900"
+                        className="w-8 h-8 lg:w-10 lg:h-10 text-theme-surface"
                         strokeWidth={2.5}
                       />
 
@@ -239,7 +239,7 @@ const WhyThisClassSection = () => {
                       <h3 className="text-2xl lg:text-3xl font-black text-white mb-2 tracking-tight">
                         {benefit.title}
                       </h3>
-                      <p className="text-base lg:text-lg text-slate-400 leading-relaxed">
+                      <p className="text-base lg:text-lg text-theme-muted leading-relaxed">
                         {benefit.description}
                       </p>
                     </div>
@@ -251,7 +251,7 @@ const WhyThisClassSection = () => {
                       whileHover={{ x: 5, opacity: 1 }}
                       transition={{ duration: 0.3 }}
                     >
-                      <Zap className="w-6 h-6 lg:w-8 lg:h-8 text-amber-400/50 group-hover:text-amber-400" />
+                      <Zap className="w-6 h-6 lg:w-8 lg:h-8 text-brand-amber-400/50 group-hover:text-brand-amber-400" />
                     </motion.div>
 
                     {/* Bottom Highlight */}
@@ -285,7 +285,7 @@ const WhyThisClassSection = () => {
             transition={{ duration: 0.8, delay: 0.3 }}
           >
             <motion.div
-              className="inline-flex items-center gap-3 px-6 py-3 border border-amber-400/30 rounded-full bg-amber-500/5"
+              className="inline-flex items-center gap-3 px-6 py-3 border border-brand-amber-400/30 rounded-full bg-brand-amber-500/5"
               whileHover={{
                 scale: 1.05,
                 borderColor: "rgba(251, 191, 36, 0.5)",
@@ -294,14 +294,14 @@ const WhyThisClassSection = () => {
             >
               <div className="flex items-center gap-2">
                 <motion.div
-                  className="w-2 h-2 rounded-full bg-amber-400"
+                  className="w-2 h-2 rounded-full bg-brand-amber-400"
                   animate={{
                     scale: [1, 1.5, 1],
                     opacity: [1, 0.5, 1],
                   }}
                   transition={{ duration: 2, repeat: Infinity }}
                 />
-                <span className="text-amber-400 font-bold text-sm lg:text-base uppercase tracking-wider">
+                <span className="text-brand-amber-400 font-bold text-sm lg:text-base uppercase tracking-wider">
                   Excellence in Every Class
                 </span>
               </div>
@@ -314,3 +314,4 @@ const WhyThisClassSection = () => {
 };
 
 export default WhyThisClassSection;
+

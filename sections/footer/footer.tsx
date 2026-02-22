@@ -25,11 +25,11 @@ const CTAFooterSection = () => {
   };
 
   return (
-    <section className="relative overflow-hidden bg-slate-950">
+    <section className="relative overflow-hidden bg-theme-bg">
       {/* Final CTA Section */}
       <div className="relative">
         {/* Background Effects */}
-        <div className="absolute inset-0 bg-gradient-to-b from-slate-950 via-red-950/20 to-slate-950" />
+        <div className="absolute inset-0 bg-gradient-to-b from-theme-bg via-brand-red-950/20 to-theme-bg" />
         <motion.div
           className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(251,191,36,0.15),transparent_70%)]"
           animate={{
@@ -58,8 +58,8 @@ const CTAFooterSection = () => {
           >
             {/* Badge */}
             <motion.div variants={itemVariants} className="mb-8">
-              <span className="inline-flex items-center gap-2 px-4 py-2 bg-amber-400/10 border border-amber-400/30 rounded-full text-amber-400 text-sm font-semibold tracking-wider">
-                <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
+              <span className="inline-flex items-center gap-2 px-4 py-2 bg-brand-amber-400/10 border border-brand-amber-400/30 rounded-full text-brand-amber-400 text-sm font-semibold tracking-wider">
+                <span className="w-2 h-2 rounded-full bg-brand-green-400 animate-pulse" />
                 LIMITED SEATS AVAILABLE
               </span>
             </motion.div>
@@ -70,7 +70,7 @@ const CTAFooterSection = () => {
               className="text-5xl md:text-7xl font-black text-white mb-6 leading-tight"
             >
               Ready to Excel in
-              <span className="block mt-2 bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 bg-clip-text text-transparent">
+              <span className="block mt-2 bg-gradient-to-r from-brand-amber-400 via-brand-yellow-400 to-brand-amber-500 bg-clip-text text-transparent">
                 2025 A/L ICT?
               </span>
             </motion.h2>
@@ -96,8 +96,8 @@ const CTAFooterSection = () => {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.98 }}
               >
-                <div className="absolute inset-0 bg-gradient-to-r from-green-400 to-green-500 rounded-2xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity" />
-                <button className="relative w-full px-10 py-6 bg-gradient-to-r from-green-500 to-green-600 text-white font-black text-lg rounded-2xl shadow-2xl shadow-green-500/50 flex items-center justify-center gap-3">
+                <div className="absolute inset-0 bg-gradient-to-r from-brand-green-400 to-brand-green-500 rounded-2xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity" />
+                <button className="relative w-full px-10 py-6 bg-gradient-to-r from-brand-green-500 to-brand-green-600 text-white font-black text-lg rounded-2xl shadow-2xl shadow-brand-green-500/50 flex items-center justify-center gap-3">
                   <MessageCircle className="w-6 h-6" />
                   Message Now on WhatsApp
                 </button>
@@ -109,7 +109,7 @@ const CTAFooterSection = () => {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.98 }}
               >
-                <button className="w-full px-10 py-6 bg-white/5 backdrop-blur-sm border-2 border-amber-400/50 text-amber-400 font-bold text-lg rounded-2xl hover:bg-amber-400/10 hover:border-amber-400 transition-all flex items-center justify-center gap-3">
+                <button className="w-full px-10 py-6 bg-white/5 backdrop-blur-sm border-2 border-brand-amber-400/50 text-brand-amber-400 font-bold text-lg rounded-2xl hover:bg-brand-amber-400/10 hover:border-brand-amber-400 transition-all flex items-center justify-center gap-3">
                   <Phone className="w-5 h-5" />
                   Call Us Direct
                 </button>
@@ -122,15 +122,15 @@ const CTAFooterSection = () => {
               className="mt-12 flex flex-wrap items-center justify-center gap-8 text-white/60"
             >
               <div className="flex items-center gap-2">
-                <div className="w-2 h-2 rounded-full bg-green-400" />
+                <div className="w-2 h-2 rounded-full bg-brand-green-400" />
                 <span className="text-sm">5000+ Active Students</span>
               </div>
               <div className="flex items-center gap-2">
-                <div className="w-2 h-2 rounded-full bg-amber-400" />
+                <div className="w-2 h-2 rounded-full bg-brand-amber-400" />
                 <span className="text-sm">4.9★ Average Rating</span>
               </div>
               <div className="flex items-center gap-2">
-                <div className="w-2 h-2 rounded-full bg-blue-400" />
+                <div className="w-2 h-2 rounded-full bg-brand-blue-400" />
                 <span className="text-sm">Expert Instruction</span>
               </div>
             </motion.div>
@@ -150,7 +150,7 @@ const CTAFooterSection = () => {
               transition={{ duration: 0.6 }}
             >
               <h3 className="text-2xl font-black text-white mb-4">
-                <span className="text-amber-400">2025 A/L</span> ICT
+                <span className="text-brand-amber-400">2025 A/L</span> ICT
               </h3>
               <p className="text-white/60 text-sm leading-relaxed">
                 Expert-led ICT revision classes designed to help you excel in
@@ -171,10 +171,10 @@ const CTAFooterSection = () => {
               <div className="space-y-3">
                 <motion.a
                   href="tel:+94701770040"
-                  className="flex items-center gap-3 text-white/80 hover:text-amber-400 transition-colors group"
+                  className="flex items-center gap-3 text-white/80 hover:text-brand-amber-400 transition-colors group"
                   whileHover={{ x: 5 }}
                 >
-                  <div className="p-2 bg-amber-400/10 rounded-lg group-hover:bg-amber-400/20 transition-colors">
+                  <div className="p-2 bg-brand-amber-400/10 rounded-lg group-hover:bg-brand-amber-400/20 transition-colors">
                     <Phone className="w-4 h-4" />
                   </div>
                   <span className="font-semibold">070 177 0040</span>
@@ -184,10 +184,10 @@ const CTAFooterSection = () => {
                   href="https://wa.me/94701770040"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-3 text-white/80 hover:text-green-400 transition-colors group"
+                  className="flex items-center gap-3 text-white/80 hover:text-brand-green-400 transition-colors group"
                   whileHover={{ x: 5 }}
                 >
-                  <div className="p-2 bg-green-400/10 rounded-lg group-hover:bg-green-400/20 transition-colors">
+                  <div className="p-2 bg-brand-green-400/10 rounded-lg group-hover:bg-brand-green-400/20 transition-colors">
                     <MessageCircle className="w-4 h-4" />
                   </div>
                   <span className="font-semibold">WhatsApp</span>
@@ -195,10 +195,10 @@ const CTAFooterSection = () => {
 
                 <motion.a
                   href="mailto:info@example.com"
-                  className="flex items-center gap-3 text-white/80 hover:text-blue-400 transition-colors group"
+                  className="flex items-center gap-3 text-white/80 hover:text-brand-blue-400 transition-colors group"
                   whileHover={{ x: 5 }}
                 >
-                  <div className="p-2 bg-blue-400/10 rounded-lg group-hover:bg-blue-400/20 transition-colors">
+                  <div className="p-2 bg-brand-blue-400/10 rounded-lg group-hover:bg-brand-blue-400/20 transition-colors">
                     <Mail className="w-4 h-4" />
                   </div>
                   <span className="font-semibold">Email Us</span>
@@ -236,8 +236,8 @@ const CTAFooterSection = () => {
                 ))}
               </div>
 
-              <div className="mt-6 p-4 bg-amber-400/5 border border-amber-400/20 rounded-xl">
-                <p className="text-amber-400 text-xs font-semibold mb-2">
+              <div className="mt-6 p-4 bg-brand-amber-400/5 border border-brand-amber-400/20 rounded-xl">
+                <p className="text-brand-amber-400 text-xs font-semibold mb-2">
                   🔥 Quick Enroll
                 </p>
                 <motion.a
@@ -247,7 +247,7 @@ const CTAFooterSection = () => {
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                 >
-                  <button className="w-full px-4 py-2 bg-gradient-to-r from-green-500 to-green-600 text-white text-sm font-bold rounded-lg hover:from-green-600 hover:to-green-700 transition-all flex items-center justify-center gap-2">
+                  <button className="w-full px-4 py-2 bg-gradient-to-r from-brand-green-500 to-brand-green-600 text-white text-sm font-bold rounded-lg hover:from-brand-green-600 hover:to-brand-green-700 transition-all flex items-center justify-center gap-2">
                     <MessageCircle className="w-4 h-4" />
                     Join via WhatsApp
                   </button>
@@ -268,7 +268,7 @@ const CTAFooterSection = () => {
               <p>© 2025 A/L ICT Revision. All rights reserved.</p>
               <p className="text-xs">
                 Led by{" "}
-                <span className="text-amber-400 font-semibold">
+                <span className="text-brand-amber-400 font-semibold">
                   Bavindu Senanayaka
                 </span>
               </p>
@@ -287,10 +287,11 @@ const CTAFooterSection = () => {
         </div>
 
         {/* Bottom Accent */}
-        <div className="h-1 bg-gradient-to-r from-transparent via-amber-400 to-transparent" />
+        <div className="h-1 bg-gradient-to-r from-transparent via-brand-amber-400 to-transparent" />
       </footer>
     </section>
   );
 };
 
 export default CTAFooterSection;
+

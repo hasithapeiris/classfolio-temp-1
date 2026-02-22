@@ -9,41 +9,41 @@ const KeyDetailsStrip = () => {
       icon: Calendar,
       label: "START DATE",
       value: "February 1st, 2026",
-      gradient: "from-red-500 to-amber-500",
-      bgGlow: "bg-red-500/10",
-      borderColor: "border-red-500/30",
+      gradient: "from-brand-red-500 to-brand-amber-500",
+      bgGlow: "bg-brand-red-500/10",
+      borderColor: "border-brand-red-500/30",
     },
     {
       icon: Clock,
       label: "CLASS TIME",
       value: "Every Saturday 7:00 PM",
-      gradient: "from-amber-500 to-yellow-400",
-      bgGlow: "bg-amber-500/10",
-      borderColor: "border-amber-500/30",
+      gradient: "from-brand-amber-500 to-brand-yellow-400",
+      bgGlow: "bg-brand-amber-500/10",
+      borderColor: "border-brand-amber-500/30",
     },
     {
       icon: MonitorPlay,
       label: "MEDIUM",
       value: "Online (Zoom)",
-      gradient: "from-yellow-400 to-amber-500",
-      bgGlow: "bg-yellow-500/10",
-      borderColor: "border-yellow-500/30",
+      gradient: "from-brand-yellow-400 to-brand-amber-500",
+      bgGlow: "bg-brand-yellow-500/10",
+      borderColor: "border-brand-yellow-500/30",
     },
     {
       icon: MapPin,
       label: "PLATFORM",
       value: "Zoom Meeting Link",
-      gradient: "from-amber-500 to-red-500",
-      bgGlow: "bg-amber-500/10",
-      borderColor: "border-amber-500/30",
+      gradient: "from-brand-amber-500 to-brand-red-500",
+      bgGlow: "bg-brand-amber-500/10",
+      borderColor: "border-brand-amber-500/30",
     },
     {
       icon: DollarSign,
       label: "COURSE FEE",
       value: "LKR 2,500 / Month",
-      gradient: "from-red-400 to-amber-400",
-      bgGlow: "bg-red-500/10",
-      borderColor: "border-red-400/30",
+      gradient: "from-brand-red-400 to-brand-amber-400",
+      bgGlow: "bg-brand-red-500/10",
+      borderColor: "border-brand-red-400/30",
     },
   ];
 
@@ -72,12 +72,12 @@ const KeyDetailsStrip = () => {
   };
 
   return (
-    <section className="relative bg-slate-950 py-16 lg:py-24 overflow-hidden">
+    <section className="relative bg-theme-bg py-16 lg:py-24 overflow-hidden">
       {/* Background Effects */}
-      <div className="absolute inset-0 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950" />
+      <div className="absolute inset-0 bg-gradient-to-b from-theme-bg via-theme-surface to-theme-bg" />
 
       <motion.div
-        className="absolute top-0 left-1/4 w-96 h-96 bg-amber-500/5 rounded-full blur-3xl"
+        className="absolute top-0 left-1/4 w-96 h-96 bg-brand-amber-500/5 rounded-full blur-3xl"
         animate={{
           scale: [1, 1.2, 1],
           opacity: [0.3, 0.5, 0.3],
@@ -86,7 +86,7 @@ const KeyDetailsStrip = () => {
       />
 
       <motion.div
-        className="absolute bottom-0 right-1/4 w-96 h-96 bg-red-500/5 rounded-full blur-3xl"
+        className="absolute bottom-0 right-1/4 w-96 h-96 bg-brand-red-500/5 rounded-full blur-3xl"
         animate={{
           scale: [1, 1.3, 1],
           opacity: [0.2, 0.4, 0.2],
@@ -120,7 +120,7 @@ const KeyDetailsStrip = () => {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <span className="text-sm lg:text-base font-bold font-fm-malithi uppercase tracking-widest text-amber-400/80 px-4 py-2 border border-amber-400/30 rounded-full bg-amber-500/5">
+            <span className="text-sm lg:text-base font-bold font-fm-malithi uppercase tracking-widest text-brand-amber-400/80 px-4 py-2 border border-brand-amber-400/30 rounded-full bg-brand-amber-500/5">
               Course Information
             </span>
           </motion.div>
@@ -132,7 +132,7 @@ const KeyDetailsStrip = () => {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, delay: 0.3 }}
           >
-            <span className="bg-gradient-to-r from-white via-amber-100 to-amber-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-white via-brand-amber-100 to-brand-amber-400 bg-clip-text text-transparent">
               m%Odk úia;r
             </span>
           </motion.h2>
@@ -161,7 +161,7 @@ const KeyDetailsStrip = () => {
               >
                 {/* Card Background with Border */}
                 <div
-                  className={`relative h-full bg-slate-900/50 backdrop-blur-sm border ${detail.borderColor} rounded-2xl p-6 lg:p-8 overflow-hidden transition-all duration-300 group-hover:bg-slate-900/70`}
+                  className={`relative h-full bg-theme-surface/50 backdrop-blur-sm border ${detail.borderColor} rounded-2xl p-6 lg:p-8 overflow-hidden transition-all duration-300 group-hover:bg-theme-surface/70`}
                 >
                   {/* Animated Glow Effect */}
                   <motion.div
@@ -184,13 +184,13 @@ const KeyDetailsStrip = () => {
                       transition={{ duration: 0.5 }}
                     >
                       <Icon
-                        className="w-6 h-6 lg:w-8 lg:h-8 text-slate-900"
+                        className="w-6 h-6 lg:w-8 lg:h-8 text-theme-surface"
                         strokeWidth={2.5}
                       />
                     </motion.div>
 
                     {/* Label */}
-                    <p className="text-xs lg:text-sm font-bold uppercase tracking-widest text-amber-400/70 mb-2">
+                    <p className="text-xs lg:text-sm font-bold uppercase tracking-widest text-brand-amber-400/70 mb-2">
                       {detail.label}
                     </p>
 
@@ -232,15 +232,15 @@ const KeyDetailsStrip = () => {
         >
           <div className="flex items-center gap-2">
             <motion.div
-              className="h-1 w-16 bg-gradient-to-r from-transparent via-amber-400 to-transparent rounded-full"
+              className="h-1 w-16 bg-gradient-to-r from-transparent via-brand-amber-400 to-transparent rounded-full"
               animate={{
                 opacity: [0.3, 1, 0.3],
               }}
               transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
             />
-            <div className="w-2 h-2 rounded-full bg-amber-400" />
+            <div className="w-2 h-2 rounded-full bg-brand-amber-400" />
             <motion.div
-              className="h-1 w-16 bg-gradient-to-r from-transparent via-amber-400 to-transparent rounded-full"
+              className="h-1 w-16 bg-gradient-to-r from-transparent via-brand-amber-400 to-transparent rounded-full"
               animate={{
                 opacity: [0.3, 1, 0.3],
               }}
@@ -259,3 +259,4 @@ const KeyDetailsStrip = () => {
 };
 
 export default KeyDetailsStrip;
+

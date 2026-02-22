@@ -17,25 +17,25 @@ const TeacherProfileSection = () => {
       icon: GraduationCap,
       title: "BSc Computer Science",
       subtitle: "University of Colombo",
-      gradient: "from-red-500 to-amber-500",
+      gradient: "from-brand-red-500 to-brand-amber-500",
     },
     {
       icon: Briefcase,
       title: "Teaching Since 2018",
       subtitle: "8+ years experience",
-      gradient: "from-amber-500 to-yellow-400",
+      gradient: "from-brand-amber-500 to-brand-yellow-400",
     },
     {
       icon: Users,
       title: "500+ Students",
       subtitle: "Successfully taught",
-      gradient: "from-yellow-400 to-amber-500",
+      gradient: "from-brand-yellow-400 to-brand-amber-500",
     },
     {
       icon: Award,
       title: "90% Success Rate",
       subtitle: "A & B passes",
-      gradient: "from-amber-500 to-red-500",
+      gradient: "from-brand-amber-500 to-brand-red-500",
     },
   ];
 
@@ -58,13 +58,13 @@ const TeacherProfileSection = () => {
   ];
 
   return (
-    <section className="relative bg-slate-950 py-20 lg:py-32 overflow-hidden">
+    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden">
       {/* Background Effects */}
-      <div className="absolute inset-0 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950" />
+      <div className="absolute inset-0 bg-gradient-to-b from-theme-bg via-theme-surface to-theme-bg" />
 
       {/* Animated Orbs */}
       <motion.div
-        className="absolute top-1/4 left-0 w-[600px] h-[600px] bg-gradient-to-br from-amber-500/10 to-transparent rounded-full blur-3xl"
+        className="absolute top-1/4 left-0 w-[600px] h-[600px] bg-gradient-to-br from-brand-amber-500/10 to-transparent rounded-full blur-3xl"
         animate={{
           scale: [1, 1.2, 1],
           opacity: [0.2, 0.4, 0.2],
@@ -72,7 +72,7 @@ const TeacherProfileSection = () => {
         transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
       />
       <motion.div
-        className="absolute bottom-1/4 right-0 w-[600px] h-[600px] bg-gradient-to-br from-red-500/10 to-transparent rounded-full blur-3xl"
+        className="absolute bottom-1/4 right-0 w-[600px] h-[600px] bg-gradient-to-br from-brand-red-500/10 to-transparent rounded-full blur-3xl"
         animate={{
           scale: [1, 1.3, 1],
           opacity: [0.2, 0.3, 0.2],
@@ -108,7 +108,7 @@ const TeacherProfileSection = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: 0.1 }}
             >
-              <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-amber-400/80 px-4 py-2 border border-amber-400/30 rounded-full bg-amber-500/5">
+              <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-brand-amber-400/80 px-4 py-2 border border-brand-amber-400/30 rounded-full bg-brand-amber-500/5">
                 Your Instructor
               </span>
             </motion.div>
@@ -122,14 +122,14 @@ const TeacherProfileSection = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
             >
               Meet Your{" "}
-              <span className="bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-brand-amber-400 via-brand-yellow-400 to-brand-amber-500 bg-clip-text text-transparent">
                 Teacher
               </span>
             </motion.h2>
 
             {/* Subtitle */}
             <motion.p
-              className="text-lg lg:text-xl text-slate-400 max-w-2xl mx-auto font-medium"
+              className="text-lg lg:text-xl text-theme-muted max-w-2xl mx-auto font-medium"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -147,9 +147,9 @@ const TeacherProfileSection = () => {
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           >
-            <div className="relative bg-slate-900/50 backdrop-blur-sm border border-slate-800/50 rounded-3xl overflow-hidden">
+            <div className="relative bg-theme-surface/50 backdrop-blur-sm border border-theme-surface-2/50 rounded-3xl overflow-hidden">
               {/* Background Gradient */}
-              <div className="absolute inset-0 bg-gradient-to-br from-amber-500/5 via-transparent to-red-500/5" />
+              <div className="absolute inset-0 bg-gradient-to-br from-brand-amber-500/5 via-transparent to-brand-red-500/5" />
 
               {/* Content Grid */}
               <div className="relative z-10 grid lg:grid-cols-5 gap-8 lg:gap-12 p-8 lg:p-12">
@@ -173,12 +173,12 @@ const TeacherProfileSection = () => {
                       />
 
                       {/* Gradient Overlay */}
-                      <div className="absolute inset-0 bg-gradient-to-t from-slate-900/50 to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-theme-surface/50 to-transparent" />
                     </div>
 
                     {/* Decorative Border */}
                     <motion.div
-                      className="absolute -inset-4 border-2 border-amber-500/20 rounded-3xl -z-10"
+                      className="absolute -inset-4 border-2 border-brand-amber-500/20 rounded-3xl -z-10"
                       animate={{
                         rotate: [0, 2, 0],
                         scale: [1, 1.02, 1],
@@ -191,7 +191,7 @@ const TeacherProfileSection = () => {
                     />
 
                     {/* Corner Accent */}
-                    <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-gradient-to-br from-amber-400 to-yellow-500 rounded-2xl -z-20 blur-xl opacity-50" />
+                    <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-gradient-to-br from-brand-amber-400 to-brand-yellow-500 rounded-2xl -z-20 blur-xl opacity-50" />
                   </div>
                 </motion.div>
 
@@ -208,7 +208,7 @@ const TeacherProfileSection = () => {
                     <h3 className="font-fm-basuru text-6xl lg:text-7xl font-bold text-white mb-2">
                       rúÿ nKavdrkdhl
                     </h3>
-                    <p className="font-fm-malithi text-red-400 font-semibold text-xl lg:text-2xl">
+                    <p className="font-fm-malithi text-brand-red-400 font-semibold text-xl lg:text-2xl">
                       ysf;k foa fjkakE" fjk foa ys;d.kak nE'
                     </p>
                   </motion.div>
@@ -230,7 +230,7 @@ const TeacherProfileSection = () => {
                           whileHover={{ scale: 1.03, y: -2 }}
                           transition={{ duration: 0.2 }}
                         >
-                          <div className="relative bg-slate-800/50 backdrop-blur-sm border border-slate-700/50 rounded-xl p-4 overflow-hidden group-hover:border-amber-500/30 transition-all duration-300">
+                          <div className="relative bg-theme-surface-2/50 backdrop-blur-sm border border-theme-border/50 rounded-xl p-4 overflow-hidden group-hover:border-brand-amber-500/30 transition-all duration-300">
                             {/* Hover Glow */}
                             <motion.div
                               className={`absolute inset-0 bg-gradient-to-br ${cred.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-300`}
@@ -241,7 +241,7 @@ const TeacherProfileSection = () => {
                                 className={`p-2 rounded-lg bg-gradient-to-br ${cred.gradient}`}
                               >
                                 <Icon
-                                  className="w-5 h-5 text-slate-900"
+                                  className="w-5 h-5 text-theme-surface"
                                   strokeWidth={2.5}
                                 />
                               </div>
@@ -249,7 +249,7 @@ const TeacherProfileSection = () => {
                                 <h4 className="text-white font-bold text-base lg:text-lg leading-tight mb-1">
                                   {cred.title}
                                 </h4>
-                                <p className="text-slate-400 text-sm font-medium">
+                                <p className="text-theme-muted text-sm font-medium">
                                   {cred.subtitle}
                                 </p>
                               </div>
@@ -268,8 +268,8 @@ const TeacherProfileSection = () => {
                     viewport={{ once: true }}
                     transition={{ duration: 0.6, delay: 0.5 }}
                   >
-                    <div className="border-l-4 border-amber-400 pl-4 lg:pl-6">
-                      <p className="text-slate-300 text-base lg:text-lg italic leading-relaxed">
+                    <div className="border-l-4 border-brand-amber-400 pl-4 lg:pl-6">
+                      <p className="text-theme-body text-base lg:text-lg italic leading-relaxed">
                         "My goal is not just to help you pass exams, but to
                         build a strong foundation in ICT that will serve you
                         throughout your career."
@@ -281,7 +281,7 @@ const TeacherProfileSection = () => {
 
               {/* Bottom Accent */}
               <motion.div
-                className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-red-500 via-amber-400 to-yellow-500"
+                className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-brand-red-500 via-brand-amber-400 to-brand-yellow-500"
                 initial={{ scaleX: 0 }}
                 whileInView={{ scaleX: 1 }}
                 viewport={{ once: true }}
@@ -307,7 +307,7 @@ const TeacherProfileSection = () => {
               transition={{ duration: 0.6 }}
             >
               Teaching{" "}
-              <span className="bg-gradient-to-r from-amber-400 to-yellow-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-brand-amber-400 to-brand-yellow-400 bg-clip-text text-transparent">
                 Philosophy
               </span>
             </motion.h3>
@@ -326,18 +326,18 @@ const TeacherProfileSection = () => {
                     transition={{ duration: 0.6, delay: index * 0.1 }}
                     whileHover={{ scale: 1.05, y: -8 }}
                   >
-                    <div className="relative bg-slate-900/40 backdrop-blur-sm border border-slate-800/50 rounded-2xl p-6 lg:p-8 text-center overflow-hidden group-hover:bg-slate-900/60 group-hover:border-amber-500/30 transition-all duration-300">
+                    <div className="relative bg-theme-surface/40 backdrop-blur-sm border border-theme-surface-2/50 rounded-2xl p-6 lg:p-8 text-center overflow-hidden group-hover:bg-theme-surface/60 group-hover:border-brand-amber-500/30 transition-all duration-300">
                       {/* Background Glow */}
-                      <motion.div className="absolute inset-0 bg-gradient-to-br from-amber-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                      <motion.div className="absolute inset-0 bg-gradient-to-br from-brand-amber-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
                       {/* Icon */}
                       <motion.div
-                        className="inline-flex p-4 rounded-xl bg-gradient-to-br from-amber-400 to-yellow-500 mb-4"
+                        className="inline-flex p-4 rounded-xl bg-gradient-to-br from-brand-amber-400 to-brand-yellow-500 mb-4"
                         whileHover={{ rotate: [0, -10, 10, 0] }}
                         transition={{ duration: 0.5 }}
                       >
                         <Icon
-                          className="w-8 h-8 text-slate-900"
+                          className="w-8 h-8 text-theme-surface"
                           strokeWidth={2.5}
                         />
                       </motion.div>
@@ -348,13 +348,13 @@ const TeacherProfileSection = () => {
                       </h4>
 
                       {/* Description */}
-                      <p className="text-slate-400 text-sm lg:text-base leading-relaxed">
+                      <p className="text-theme-muted text-sm lg:text-base leading-relaxed">
                         {approach.description}
                       </p>
 
                       {/* Bottom Accent */}
                       <motion.div
-                        className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-400 to-yellow-500 opacity-0 group-hover:opacity-100"
+                        className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-brand-amber-400 to-brand-yellow-500 opacity-0 group-hover:opacity-100"
                         initial={{ scaleX: 0 }}
                         whileHover={{ scaleX: 1 }}
                         transition={{ duration: 0.3 }}
@@ -364,7 +364,7 @@ const TeacherProfileSection = () => {
 
                     {/* Outer Glow */}
                     <motion.div
-                      className="absolute inset-0 bg-gradient-to-br from-amber-400 to-yellow-500 opacity-0 group-hover:opacity-10 blur-2xl rounded-2xl -z-10"
+                      className="absolute inset-0 bg-gradient-to-br from-brand-amber-400 to-brand-yellow-500 opacity-0 group-hover:opacity-10 blur-2xl rounded-2xl -z-10"
                       initial={{ opacity: 0 }}
                       whileHover={{ opacity: 0.1 }}
                       transition={{ duration: 0.3 }}
@@ -381,3 +381,4 @@ const TeacherProfileSection = () => {
 };
 
 export default TeacherProfileSection;
+

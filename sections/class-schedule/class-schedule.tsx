@@ -16,7 +16,7 @@ const ClassScheduleSection = () => {
       duration: "2 Hours",
       mode: "Online (Zoom)",
       seats: "15 seats available",
-      gradient: "from-red-500 to-amber-500",
+      gradient: "from-brand-red-500 to-brand-amber-500",
       icon: Calendar,
     },
     {
@@ -27,7 +27,7 @@ const ClassScheduleSection = () => {
       duration: "2 Hours",
       mode: "Online (Zoom)",
       seats: "12 seats available",
-      gradient: "from-amber-500 to-yellow-400",
+      gradient: "from-brand-amber-500 to-brand-yellow-400",
       icon: Zap,
     },
     {
@@ -38,7 +38,7 @@ const ClassScheduleSection = () => {
       duration: "3 Hours",
       mode: "Physical Class",
       seats: "8 seats available",
-      gradient: "from-yellow-400 to-amber-500",
+      gradient: "from-brand-yellow-400 to-brand-amber-500",
       icon: Users,
     },
   ];
@@ -67,13 +67,13 @@ const ClassScheduleSection = () => {
   };
 
   return (
-    <section className="relative bg-slate-950 py-20 lg:py-32 overflow-hidden">
+    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden">
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950" />
+      <div className="absolute inset-0 bg-gradient-to-b from-theme-bg via-theme-surface to-theme-bg" />
 
       {/* Animated Orbs */}
       <motion.div
-        className="absolute top-1/3 right-0 w-[500px] h-[500px] bg-gradient-to-br from-amber-500/10 to-transparent rounded-full blur-3xl"
+        className="absolute top-1/3 right-0 w-[500px] h-[500px] bg-gradient-to-br from-brand-amber-500/10 to-transparent rounded-full blur-3xl"
         animate={{
           scale: [1, 1.2, 1],
           opacity: [0.3, 0.5, 0.3],
@@ -81,7 +81,7 @@ const ClassScheduleSection = () => {
         transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
       />
       <motion.div
-        className="absolute bottom-1/3 left-0 w-[500px] h-[500px] bg-gradient-to-br from-red-500/10 to-transparent rounded-full blur-3xl"
+        className="absolute bottom-1/3 left-0 w-[500px] h-[500px] bg-gradient-to-br from-brand-red-500/10 to-transparent rounded-full blur-3xl"
         animate={{
           scale: [1, 1.3, 1],
           opacity: [0.2, 0.4, 0.2],
@@ -117,7 +117,7 @@ const ClassScheduleSection = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.6, delay: 0.1 }}
             >
-              <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-amber-400/80 px-4 py-2 border border-amber-400/30 rounded-full bg-amber-500/5">
+              <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-brand-amber-400/80 px-4 py-2 border border-brand-amber-400/30 rounded-full bg-brand-amber-500/5">
                 Available Batches
               </span>
             </motion.div>
@@ -130,7 +130,7 @@ const ClassScheduleSection = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.8, delay: 0.2 }}
             >
-              <span className="bg-gradient-to-r from-white via-amber-100 to-amber-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-white via-brand-amber-100 to-brand-amber-400 bg-clip-text text-transparent">
                 Class
               </span>{" "}
               Schedule
@@ -138,7 +138,7 @@ const ClassScheduleSection = () => {
 
             {/* Subtitle */}
             <motion.p
-              className="text-lg lg:text-xl text-slate-400 max-w-2xl mx-auto font-medium"
+              className="text-lg lg:text-xl text-theme-muted max-w-2xl mx-auto font-medium"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
@@ -164,8 +164,8 @@ const ClassScheduleSection = () => {
                   onClick={() => setActiveBatch(index)}
                   className={`relative px-6 py-3 lg:px-8 lg:py-4 rounded-full font-bold text-sm lg:text-base transition-all duration-300 ${
                     activeBatch === index
-                      ? "text-slate-900"
-                      : "text-white hover:text-amber-400"
+                      ? "text-theme-surface"
+                      : "text-white hover:text-brand-amber-400"
                   }`}
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
@@ -182,7 +182,7 @@ const ClassScheduleSection = () => {
                       }}
                     />
                   ) : (
-                    <div className="absolute inset-0 bg-slate-800/50 rounded-full border border-slate-700/50" />
+                    <div className="absolute inset-0 bg-theme-surface-2/50 rounded-full border border-theme-border/50" />
                   )}
 
                   {/* Content */}
@@ -204,7 +204,7 @@ const ClassScheduleSection = () => {
             className="relative"
           >
             {/* Main Card */}
-            <div className="relative bg-slate-900/50 backdrop-blur-sm border border-slate-800/50 rounded-3xl p-8 lg:p-12 overflow-hidden">
+            <div className="relative bg-theme-surface/50 backdrop-blur-sm border border-theme-surface-2/50 rounded-3xl p-8 lg:p-12 overflow-hidden">
               {/* Background Glow */}
               <div
                 className={`absolute inset-0 bg-gradient-to-br ${batches[activeBatch].gradient} opacity-5`}
@@ -234,7 +234,7 @@ const ClassScheduleSection = () => {
                     animate={{ scale: 1 }}
                     transition={{ type: "spring", stiffness: 200, delay: 0.2 }}
                   >
-                    <span className="text-slate-900 font-black text-sm uppercase tracking-wider">
+                    <span className="text-theme-surface font-black text-sm uppercase tracking-wider">
                       {batches[activeBatch].level}
                     </span>
                   </motion.div>
@@ -254,7 +254,7 @@ const ClassScheduleSection = () => {
                   {/* Days Card */}
                   <motion.div
                     variants={itemVariants}
-                    className="group relative bg-slate-800/50 backdrop-blur-sm border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:bg-slate-800/70 hover:border-amber-500/30 transition-all duration-300"
+                    className="group relative bg-theme-surface-2/50 backdrop-blur-sm border border-theme-border/50 rounded-2xl p-6 lg:p-8 hover:bg-theme-surface-2/70 hover:border-brand-amber-500/30 transition-all duration-300"
                     whileHover={{ scale: 1.02, y: -5 }}
                   >
                     <div className="flex items-start gap-4">
@@ -262,12 +262,12 @@ const ClassScheduleSection = () => {
                         className={`p-3 rounded-xl bg-gradient-to-br ${batches[activeBatch].gradient}`}
                       >
                         <Calendar
-                          className="w-6 h-6 text-slate-900"
+                          className="w-6 h-6 text-theme-surface"
                           strokeWidth={2.5}
                         />
                       </div>
                       <div>
-                        <p className="text-sm text-slate-400 font-semibold uppercase tracking-wider mb-2">
+                        <p className="text-sm text-theme-muted font-semibold uppercase tracking-wider mb-2">
                           Class Days
                         </p>
                         <p className="text-2xl lg:text-3xl font-black text-white">
@@ -280,7 +280,7 @@ const ClassScheduleSection = () => {
                   {/* Time Card */}
                   <motion.div
                     variants={itemVariants}
-                    className="group relative bg-slate-800/50 backdrop-blur-sm border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:bg-slate-800/70 hover:border-amber-500/30 transition-all duration-300"
+                    className="group relative bg-theme-surface-2/50 backdrop-blur-sm border border-theme-border/50 rounded-2xl p-6 lg:p-8 hover:bg-theme-surface-2/70 hover:border-brand-amber-500/30 transition-all duration-300"
                     whileHover={{ scale: 1.02, y: -5 }}
                   >
                     <div className="flex items-start gap-4">
@@ -288,12 +288,12 @@ const ClassScheduleSection = () => {
                         className={`p-3 rounded-xl bg-gradient-to-br ${batches[activeBatch].gradient}`}
                       >
                         <Clock
-                          className="w-6 h-6 text-slate-900"
+                          className="w-6 h-6 text-theme-surface"
                           strokeWidth={2.5}
                         />
                       </div>
                       <div>
-                        <p className="text-sm text-slate-400 font-semibold uppercase tracking-wider mb-2">
+                        <p className="text-sm text-theme-muted font-semibold uppercase tracking-wider mb-2">
                           Timing
                         </p>
                         <p className="text-2xl lg:text-3xl font-black text-white">
@@ -306,7 +306,7 @@ const ClassScheduleSection = () => {
                   {/* Duration Card */}
                   <motion.div
                     variants={itemVariants}
-                    className="group relative bg-slate-800/50 backdrop-blur-sm border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:bg-slate-800/70 hover:border-amber-500/30 transition-all duration-300"
+                    className="group relative bg-theme-surface-2/50 backdrop-blur-sm border border-theme-border/50 rounded-2xl p-6 lg:p-8 hover:bg-theme-surface-2/70 hover:border-brand-amber-500/30 transition-all duration-300"
                     whileHover={{ scale: 1.02, y: -5 }}
                   >
                     <div className="flex items-start gap-4">
@@ -314,12 +314,12 @@ const ClassScheduleSection = () => {
                         className={`p-3 rounded-xl bg-gradient-to-br ${batches[activeBatch].gradient}`}
                       >
                         <Zap
-                          className="w-6 h-6 text-slate-900"
+                          className="w-6 h-6 text-theme-surface"
                           strokeWidth={2.5}
                         />
                       </div>
                       <div>
-                        <p className="text-sm text-slate-400 font-semibold uppercase tracking-wider mb-2">
+                        <p className="text-sm text-theme-muted font-semibold uppercase tracking-wider mb-2">
                           Duration
                         </p>
                         <p className="text-2xl lg:text-3xl font-black text-white">
@@ -332,7 +332,7 @@ const ClassScheduleSection = () => {
                   {/* Mode Card */}
                   <motion.div
                     variants={itemVariants}
-                    className="group relative bg-slate-800/50 backdrop-blur-sm border border-slate-700/50 rounded-2xl p-6 lg:p-8 hover:bg-slate-800/70 hover:border-amber-500/30 transition-all duration-300"
+                    className="group relative bg-theme-surface-2/50 backdrop-blur-sm border border-theme-border/50 rounded-2xl p-6 lg:p-8 hover:bg-theme-surface-2/70 hover:border-brand-amber-500/30 transition-all duration-300"
                     whileHover={{ scale: 1.02, y: -5 }}
                   >
                     <div className="flex items-start gap-4">
@@ -340,12 +340,12 @@ const ClassScheduleSection = () => {
                         className={`p-3 rounded-xl bg-gradient-to-br ${batches[activeBatch].gradient}`}
                       >
                         <MapPin
-                          className="w-6 h-6 text-slate-900"
+                          className="w-6 h-6 text-theme-surface"
                           strokeWidth={2.5}
                         />
                       </div>
                       <div>
-                        <p className="text-sm text-slate-400 font-semibold uppercase tracking-wider mb-2">
+                        <p className="text-sm text-theme-muted font-semibold uppercase tracking-wider mb-2">
                           Class Mode
                         </p>
                         <p className="text-2xl lg:text-3xl font-black text-white">
@@ -363,16 +363,16 @@ const ClassScheduleSection = () => {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.6, duration: 0.5 }}
                 >
-                  <div className="inline-flex items-center gap-3 px-6 py-3 bg-slate-800/50 border border-amber-400/30 rounded-full">
+                  <div className="inline-flex items-center gap-3 px-6 py-3 bg-theme-surface-2/50 border border-brand-amber-400/30 rounded-full">
                     <Users
-                      className="w-5 h-5 text-amber-400"
+                      className="w-5 h-5 text-brand-amber-400"
                       strokeWidth={2.5}
                     />
                     <span className="text-white font-bold">
                       {batches[activeBatch].seats}
                     </span>
                     <motion.div
-                      className="w-2 h-2 rounded-full bg-amber-400"
+                      className="w-2 h-2 rounded-full bg-brand-amber-400"
                       animate={{
                         scale: [1, 1.5, 1],
                         opacity: [1, 0.5, 1],
@@ -404,7 +404,7 @@ const ClassScheduleSection = () => {
 
           {/* Quick Reference Table */}
           <motion.div
-            className="mt-16 overflow-hidden rounded-2xl border border-slate-800/50"
+            className="mt-16 overflow-hidden rounded-2xl border border-theme-surface-2/50"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
@@ -413,37 +413,37 @@ const ClassScheduleSection = () => {
             <div className="overflow-x-auto">
               <table className="w-full">
                 <thead>
-                  <tr className="bg-slate-900/70 border-b border-slate-800">
-                    <th className="px-6 py-4 text-left text-sm font-bold uppercase tracking-wider text-amber-400">
+                  <tr className="bg-theme-surface/70 border-b border-theme-surface-2">
+                    <th className="px-6 py-4 text-left text-sm font-bold uppercase tracking-wider text-brand-amber-400">
                       Batch
                     </th>
-                    <th className="px-6 py-4 text-left text-sm font-bold uppercase tracking-wider text-amber-400">
+                    <th className="px-6 py-4 text-left text-sm font-bold uppercase tracking-wider text-brand-amber-400">
                       Days
                     </th>
-                    <th className="px-6 py-4 text-left text-sm font-bold uppercase tracking-wider text-amber-400">
+                    <th className="px-6 py-4 text-left text-sm font-bold uppercase tracking-wider text-brand-amber-400">
                       Time
                     </th>
-                    <th className="px-6 py-4 text-left text-sm font-bold uppercase tracking-wider text-amber-400">
+                    <th className="px-6 py-4 text-left text-sm font-bold uppercase tracking-wider text-brand-amber-400">
                       Mode
                     </th>
                   </tr>
                 </thead>
-                <tbody className="bg-slate-900/40">
+                <tbody className="bg-theme-surface/40">
                   {batches.map((batch, index) => (
                     <motion.tr
                       key={index}
-                      className="border-b border-slate-800/50 hover:bg-slate-800/50 transition-colors cursor-pointer"
+                      className="border-b border-theme-surface-2/50 hover:bg-theme-surface-2/50 transition-colors cursor-pointer"
                       onClick={() => setActiveBatch(index)}
                       whileHover={{ backgroundColor: "rgba(15, 23, 42, 0.5)" }}
                     >
                       <td className="px-6 py-4 text-white font-bold">
                         {batch.name}
                       </td>
-                      <td className="px-6 py-4 text-slate-300">{batch.days}</td>
-                      <td className="px-6 py-4 text-slate-300">{batch.time}</td>
+                      <td className="px-6 py-4 text-theme-body">{batch.days}</td>
+                      <td className="px-6 py-4 text-theme-body">{batch.time}</td>
                       <td className="px-6 py-4">
                         <span
-                          className={`inline-block px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r ${batch.gradient} text-slate-900`}
+                          className={`inline-block px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r ${batch.gradient} text-theme-surface`}
                         >
                           {batch.mode}
                         </span>
@@ -461,3 +461,4 @@ const ClassScheduleSection = () => {
 };
 
 export default ClassScheduleSection;
+
