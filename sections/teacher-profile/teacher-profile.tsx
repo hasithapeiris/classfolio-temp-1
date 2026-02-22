@@ -100,7 +100,7 @@ const TeacherProfileSection = () => {
             >
               <div className="relative z-10 aspect-[4/5] rounded-3xl overflow-hidden border border-white/10 group">
                 <img
-                  src="/hero-instructor.webp" // Reusing the correct path from hero if available or staying placeholder
+                  src="/persona.png"
                   alt="Instructor"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />

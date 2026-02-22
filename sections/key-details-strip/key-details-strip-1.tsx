@@ -132,7 +132,7 @@ const KeyDetailsStrip = () => {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, delay: 0.3 }}
           >
-            <span className="bg-gradient-to-r from-white via-brand-amber-100 to-brand-amber-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-white via-brand-amber-100 to-brand-amber-400 bg-clip-text text-transparent font-notoserif">
               ප්‍රධාන විස්තර
             </span>
           </motion.h2>

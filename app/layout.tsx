@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Outfit, Inter, Maname } from "next/font/google";
+import { Outfit, Inter, Maname, Noto_Serif } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 
@@ -16,6 +16,12 @@ const inter = Inter({
 const maname = Maname({
   variable: "--font-maname",
   subsets: ["sinhala"],
+  weight: "400",
+});
+
+const notoserif = Noto_Serif({
+  variable: "--font-notoserif",
+  subsets: ["latin"],
   weight: "400",
 });
 
@@ -44,7 +50,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${outfit.variable} ${inter.variable} ${maname.variable} ${fmBasuru.variable} ${fmMalithi.variable}`}
+      className={`${outfit.variable} ${inter.variable} ${maname.variable} ${fmBasuru.variable} ${fmMalithi.variable} ${notoserif.variable}`}
     >
       <body className="antialiased">{children}</body>
     </html>

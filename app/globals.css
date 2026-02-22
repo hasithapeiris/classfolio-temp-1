@@ -43,6 +43,7 @@
   --font-sans: var(--font-inter);
   --font-heading: var(--font-outfit);
   --font-maname: var(--font-maname);
+  --font-notoserif: var(--font-notoserif);
   --font-fm-basuru: var(--font-fm-basuru);
   --font-fm-malithi: var(--font-fm-malithi);
 
@@ -91,16 +92,6 @@ body {
   color: var(--foreground);
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family:
-    var(--font-heading), var(--font-sans), Arial, Helvetica, sans-serif;
-}
-
 .font-fm-basuru {
   font-family: var(--font-fm-basuru);
 }
@@ -108,7 +99,3 @@ h6 {
 .font-fm-malithi {
   font-family: var(--font-fm-malithi);
 }
-
-/* .font-maname {
-  font-family: var(--font-maname);
-} */

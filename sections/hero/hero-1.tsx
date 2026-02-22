@@ -190,14 +190,14 @@ const HeroSection = () => {
               {/* Course Title */}
               <motion.div className="pt-16" variants={fadeInLeftVariants}>
                 <motion.h2
-                  className="flex items-center gap-3 text-4xl lg:text-6xl font-black text-white leading-none tracking-tight font-maname"
+                  className="flex items-center gap-3 text-4xl lg:text-6xl font-black text-white leading-none tracking-tight font-fm-basuru"
                   initial={{ opacity: 0, x: -30 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.7, delay: 1 }}
                 >
                   පුනරීක්ෂණය
                   <motion.span
-                    className="block bg-gradient-to-r from-brand-red-400 via-brand-amber-400 to-brand-yellow-400 bg-clip-text text-transparent"
+                    className="block bg-gradient-to-r from-brand-red-400 via-brand-amber-400 to-brand-yellow-400 bg-clip-text text-transparent font-heading"
                     initial={{ opacity: 0, x: -30 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.7, delay: 1.1 }}
