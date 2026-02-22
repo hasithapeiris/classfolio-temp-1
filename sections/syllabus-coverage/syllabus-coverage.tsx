@@ -9,63 +9,63 @@ const SyllabusCoverageSection = () => {
 
   const modules = [
     {
-      title: "Database Management Systems",
+      title: "දත්ත සමුදාය කළමනාකරණ පද්ධති (DBMS)",
       icon: Layers,
       gradient: "from-brand-red-500 to-brand-amber-500",
       topics: [
-        "Database Design & ER Diagrams",
+        "දත්ත සමුදාය සැලසුම් කිරීම සහ ER සටහන්",
         "Normalization (1NF, 2NF, 3NF, BCNF)",
-        "SQL Queries & Data Manipulation",
-        "Transactions & ACID Properties",
-        "Database Security & Integrity",
+        "SQL විමසුම් සහ දත්ත හැසිරවීම",
+        "ගනුදෙනු සහ ACID ලක්ෂණ",
+        "දත්ත සමුදාය ආරක්ෂාව සහ ඒකාබද්ධතාවය",
       ],
     },
     {
-      title: "Programming Concepts",
+      title: "ක්‍රමලේඛන සංකල්ප (Programming)",
       icon: Zap,
       gradient: "from-brand-amber-500 to-brand-yellow-400",
       topics: [
-        "Object-Oriented Programming (OOP)",
-        "Data Structures & Algorithms",
-        "Problem Solving Techniques",
-        "Recursion & Dynamic Programming",
-        "Code Optimization Strategies",
+        "වස්තු නැඹුරු ක්‍රමලේඛනය (OOP)",
+        "දත්ත ව්‍යුහයන් සහ ඇල්ගොරිතම",
+        "ගැටලු විසඳීමේ තාක්ෂණික ක්‍රම",
+        "Recursion සහ dynamic programming",
+        "කේත ප්‍රශස්තකරණ උපාය මාර්ග",
       ],
     },
     {
-      title: "Computer Architecture",
+      title: "පරිගණක නිර්මාණ ශිල්පය",
       icon: BookOpen,
       gradient: "from-brand-yellow-400 to-brand-amber-500",
       topics: [
-        "CPU Organization & Instruction Cycle",
-        "Memory Hierarchy & Cache",
-        "I/O Systems & Peripherals",
-        "Assembly Language Basics",
-        "Performance Metrics",
+        "CPU සංවිධානය සහ උපදෙස් චක්‍රය",
+        "මතක ධුරාවලිය සහ Cache මතකය",
+        "I/O පද්ධති සහ පර්යන්ත උපාංග",
+        "Assembly භාෂාවේ මූලික කරුණු",
+        "කාර්ය සාධන මිනුම්",
       ],
     },
     {
-      title: "Networks & Communication",
+      title: "ජාලකරණය හා සන්නිවේදනය",
       icon: Layers,
       gradient: "from-brand-amber-500 to-brand-red-500",
       topics: [
-        "OSI & TCP/IP Models",
-        "Network Protocols & Standards",
-        "IP Addressing & Subnetting",
-        "Network Security Fundamentals",
-        "Wireless & Mobile Networks",
+        "OSI සහ TCP/IP ආකෘති",
+        "ජාල කෙටුම්පත් සහ ප්‍රමිතීන්",
+        "IP ලිපින සහ Subnetting",
+        "ජාල ආරක්ෂණයේ මූලික කරුණු",
+        "රැහැන් රහිත සහ ජංගම ජාල",
       ],
     },
     {
-      title: "Past Paper Mastery",
+      title: "පසුගිය විභාග ප්‍රශ්න පත්‍ර ප්‍රගුණ කිරීම",
       icon: CheckCircle2,
       gradient: "from-brand-red-400 to-brand-amber-400",
       topics: [
-        "2015-2025 Past Papers Analysis",
-        "Common Question Patterns",
-        "Exam Strategy & Time Management",
-        "Mark Scheme Understanding",
-        "Revision Techniques",
+        "2015-2025 පසුගිය ප්‍රශ්න පත්‍ර විශ්ලේෂණය",
+        "පොදු ප්‍රශ්න රටාවන්",
+        "විභාග උපාය මාර්ග සහ කාල කළමනාකරණය",
+        "ලකුණු ලබා දීමේ ක්‍රමය අවබෝධ කර ගැනීම",
+        "පුනරීක්ෂණ ක්‍රම",
       ],
     },
   ];
@@ -95,7 +95,7 @@ const SyllabusCoverageSection = () => {
   };
 
   return (
-    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden">
+    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden font-maname">
       {/* Background Effects */}
       <div className="absolute inset-0 bg-gradient-to-b from-theme-bg via-theme-surface to-theme-bg" />
 
@@ -158,7 +158,7 @@ const SyllabusCoverageSection = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
             >
               <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-brand-amber-400/80 px-4 py-2 border border-brand-amber-400/30 rounded-full bg-brand-amber-500/5">
-                Complete Coverage
+                සම්පූර්ණ විෂය නිර්දේශය
               </span>
             </motion.div>
 
@@ -171,9 +171,9 @@ const SyllabusCoverageSection = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
             >
               <span className="bg-gradient-to-r from-white via-brand-amber-100 to-brand-amber-400 bg-clip-text text-transparent">
-                Syllabus
+                විෂය නිර්දේශය
               </span>{" "}
-              Snapshot
+              බැලූ බැල්මට
             </motion.h2>
 
             {/* Subtitle */}
@@ -184,7 +184,8 @@ const SyllabusCoverageSection = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.8, delay: 0.3 }}
             >
-              Every topic you need to master for your A/L ICT exam
+              උසස් පෙළ තොරතුරු හා සන්නිවේදන තාක්ෂණ විෂය සඳහා ඔබ ඉගෙන ගත යුතු
+              සියලුම දෑ.
             </motion.p>
           </motion.div>
 
@@ -253,7 +254,9 @@ const SyllabusCoverageSection = () => {
                       >
                         <ChevronDown
                           className={`w-7 h-7 transition-colors duration-300 ${
-                            isExpanded ? "text-brand-amber-400" : "text-theme-muted-2"
+                            isExpanded
+                              ? "text-brand-amber-400"
+                              : "text-theme-muted-2"
                           }`}
                           strokeWidth={3}
                         />
@@ -398,4 +401,3 @@ const SyllabusCoverageSection = () => {
 };
 
 export default SyllabusCoverageSection;
-

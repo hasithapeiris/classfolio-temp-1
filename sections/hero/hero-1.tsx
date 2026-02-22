@@ -144,8 +144,8 @@ const HeroSection = () => {
                   whileHover={{ scale: 1.05 }}
                   transition={{ type: "spring", stiffness: 400, damping: 10 }}
                 >
-                  <span className="text-4xl lg:text-5xl text-brand-amber-400 font-bold uppercase tracking-tighter bg-gradient-to-r from-brand-red-500/20 via-brand-amber-500/20 to-brand-red-500/20 border border-brand-amber-400/30">
-                    Information & Communication Technology
+                  <span className="text-4xl lg:text-5xl text-brand-amber-400 font-bold uppercase tracking-tighter bg-gradient-to-r from-brand-red-500/20 via-brand-amber-500/20 to-brand-red-500/20 border border-brand-amber-400/30 font-maname">
+                    තොරතුරු හා සන්නිවේදන තාක්ෂණය
                   </span>
                 </motion.div>
               </motion.div>
@@ -190,19 +190,19 @@ const HeroSection = () => {
               {/* Course Title */}
               <motion.div className="pt-16" variants={fadeInLeftVariants}>
                 <motion.h2
-                  className="flex items-center gap-3 text-4xl lg:text-6xl font-black text-white leading-none tracking-tight"
+                  className="flex items-center gap-3 text-4xl lg:text-6xl font-black text-white leading-none tracking-tight font-maname"
                   initial={{ opacity: 0, x: -30 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.7, delay: 1 }}
                 >
-                  REVISION
+                  පුනරීක්ෂණය
                   <motion.span
                     className="block bg-gradient-to-r from-brand-red-400 via-brand-amber-400 to-brand-yellow-400 bg-clip-text text-transparent"
                     initial={{ opacity: 0, x: -30 }}
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ duration: 0.7, delay: 1.1 }}
                   >
-                    (ONLINE)
+                    (Online)
                   </motion.span>
                 </motion.h2>
               </motion.div>

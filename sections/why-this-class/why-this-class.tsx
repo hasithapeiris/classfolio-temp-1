@@ -14,39 +14,41 @@ const WhyThisClassSection = () => {
   const benefits = [
     {
       icon: Users,
-      title: "Small Batch Attention",
+      title: "සීමිත සිසුන් සංඛ්‍යාවක්",
       description:
-        "Limited students per batch for personalized guidance and better focus",
+        "සෑම සිසුවෙකු කෙරෙහිම පෞද්ගලික අවධානය යොමු කිරීම සඳහා එක් කණ්ඩායමකට සීමිත සිසුන් සංඛ්‍යාවක් පමණක් බඳවා ගනු ලැබේ.",
       gradient: "from-brand-red-500 to-brand-amber-500",
       delay: 0.1,
     },
     {
       icon: FileText,
-      title: "Weekly Model Papers",
-      description: "Regular practice tests designed to match A/L exam patterns",
+      title: "සතිපතා ප්‍රශ්න පත්‍ර",
+      description:
+        "විභාග රටාවට අනුකූලව සකස් කරන ලද ආදර්ශ ප්‍රශ්න පත්‍ර හරහා නිරන්තර පුහුණුව ලබා දීම.",
       gradient: "from-brand-amber-500 to-brand-yellow-400",
       delay: 0.2,
     },
     {
       icon: MessageSquare,
-      title: "Past Paper Discussions",
+      title: "පසුගිය ප්‍රශ්න පත්‍ර සාකච්ඡාව",
       description:
-        "Comprehensive analysis of previous years' questions and answers",
+        "පසුගිය වසරවල උසස් පෙළ විභාග ප්‍රශ්න පත්‍ර සහ ඒවායේ පිළිතුරු පිළිබඳ ගැඹුරු විශ්ලේෂණයක් සිදු කිරීම.",
       gradient: "from-brand-yellow-400 to-brand-amber-500",
       delay: 0.3,
     },
     {
       icon: Video,
-      title: "Recorded Revisions",
-      description: "Access class recordings anytime for effective revision",
+      title: "පන්ති පටිගත කිරීම් (Recordings)",
+      description:
+        "ඕනෑම වෙලාවක නැවත නැරඹිය හැකි පරිදි පන්ති පටිගත කිරීම් ලබා දීම.",
       gradient: "from-brand-amber-500 to-brand-red-500",
       delay: 0.4,
     },
     {
       icon: Target,
-      title: "Individual Doubt Sessions",
+      title: "තනි තනිව අවධානය යොමු කිරීම",
       description:
-        "One-on-one support to clear your specific doubts and concerns",
+        "ඔබේ ගැටලු සහ අපැහැදිලි තැන් නිරාකරණය කර ගැනීම සඳහා විශේෂ අවස්ථාවන් ලබා දීම.",
       gradient: "from-brand-red-400 to-brand-amber-400",
       delay: 0.5,
     },
@@ -77,7 +79,7 @@ const WhyThisClassSection = () => {
   };
 
   return (
-    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden">
+    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden font-maname">
       {/* Animated Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-theme-bg via-theme-surface to-brand-red-950/30" />
 
@@ -148,7 +150,7 @@ const WhyThisClassSection = () => {
                 style={{ transformOrigin: "left" }}
               />
               <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-brand-amber-400/80">
-                What Makes Us Different
+                අපේ විශේෂත්වය
               </span>
             </motion.div>
 
@@ -160,9 +162,9 @@ const WhyThisClassSection = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.8, delay: 0.3 }}
             >
-              Why{" "}
+              ඇයි මේ{" "}
               <span className="bg-gradient-to-r from-brand-amber-400 via-brand-yellow-400 to-brand-amber-500 bg-clip-text text-transparent">
-                This Class?
+                පන්තිය?
               </span>
             </motion.h2>
 
@@ -174,7 +176,7 @@ const WhyThisClassSection = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.8, delay: 0.4 }}
             >
-              Comprehensive support designed to maximize your A/L success
+              ඔබේ උසස් පෙළ ජයග්‍රහණය වෙනුවෙන්ම සැකසූ සුවිශේෂී වැඩපිළිවෙළක්.
             </motion.p>
           </motion.div>
 
@@ -314,4 +316,3 @@ const WhyThisClassSection = () => {
 };
 
 export default WhyThisClassSection;
-

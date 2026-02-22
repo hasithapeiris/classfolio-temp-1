@@ -9,35 +9,35 @@ const ClassScheduleSection = () => {
 
   const batches = [
     {
-      name: "Theory Batch",
-      level: "Foundation & Advanced",
-      days: "Monday & Thursday",
-      time: "6:30 PM – 8:30 PM",
-      duration: "2 Hours",
+      name: "සිද්ධාන්ත පන්තිය",
+      level: "මූලික සහ උසස්",
+      days: "සඳුදා සහ බ්‍රහස්පතින්දා",
+      time: "ප.ව. 6:30 – 8:30",
+      duration: "පැය 2",
       mode: "Online (Zoom)",
-      seats: "15 seats available",
+      seats: "තවත් සිසුන් 15ක් සඳහා ඉඩ ඇත",
       gradient: "from-brand-red-500 to-brand-amber-500",
       icon: Calendar,
     },
     {
-      name: "Revision Batch",
-      level: "Exam Focused",
-      days: "Every Saturday",
-      time: "7:00 PM – 9:00 PM",
-      duration: "2 Hours",
+      name: "පුනරීක්ෂණ පන්තිය",
+      level: "විභාග කේන්ද්‍රීය",
+      days: "සෑම සෙනසුරාදාවකම",
+      time: "ප.ව. 7:00 – 9:00",
+      duration: "පැය 2",
       mode: "Online (Zoom)",
-      seats: "12 seats available",
+      seats: "තවත් සිසුන් 12ක් සඳහා ඉඩ ඇත",
       gradient: "from-brand-amber-500 to-brand-yellow-400",
       icon: Zap,
     },
     {
-      name: "Weekend Intensive",
-      level: "Fast Track",
-      days: "Saturday & Sunday",
-      time: "10:00 AM – 1:00 PM",
-      duration: "3 Hours",
+      name: "සති අන්ත පන්තිය",
+      level: "කෙටි කාලීන",
+      days: "සෙනසුරාදා සහ ඉරිදා",
+      time: "පෙ.ව. 10:00 – ප.ව. 1:00",
+      duration: "පැය 3",
       mode: "Physical Class",
-      seats: "8 seats available",
+      seats: "තවත් සිසුන් 8ක් සඳහා ඉඩ ඇත",
       gradient: "from-brand-yellow-400 to-brand-amber-500",
       icon: Users,
     },
@@ -67,7 +67,7 @@ const ClassScheduleSection = () => {
   };
 
   return (
-    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden">
+    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden font-maname">
       {/* Background */}
       <div className="absolute inset-0 bg-gradient-to-b from-theme-bg via-theme-surface to-theme-bg" />
 
@@ -118,7 +118,7 @@ const ClassScheduleSection = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
             >
               <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-brand-amber-400/80 px-4 py-2 border border-brand-amber-400/30 rounded-full bg-brand-amber-500/5">
-                Available Batches
+                පවතින කණ්ඩායම්
               </span>
             </motion.div>
 
@@ -131,9 +131,9 @@ const ClassScheduleSection = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
             >
               <span className="bg-gradient-to-r from-white via-brand-amber-100 to-brand-amber-400 bg-clip-text text-transparent">
-                Class
+                පන්ති
               </span>{" "}
-              Schedule
+              කාලසටහන
             </motion.h2>
 
             {/* Subtitle */}
@@ -144,7 +144,7 @@ const ClassScheduleSection = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.8, delay: 0.3 }}
             >
-              Choose the batch that fits your schedule
+              ඔබට පහසු වේලාවකට අනුව කණ්ඩායමක් තෝරාගන්න.
             </motion.p>
           </motion.div>
 
@@ -439,8 +439,12 @@ const ClassScheduleSection = () => {
                       <td className="px-6 py-4 text-white font-bold">
                         {batch.name}
                       </td>
-                      <td className="px-6 py-4 text-theme-body">{batch.days}</td>
-                      <td className="px-6 py-4 text-theme-body">{batch.time}</td>
+                      <td className="px-6 py-4 text-theme-body">
+                        {batch.days}
+                      </td>
+                      <td className="px-6 py-4 text-theme-body">
+                        {batch.time}
+                      </td>
                       <td className="px-6 py-4">
                         <span
                           className={`inline-block px-3 py-1 rounded-full text-xs font-bold bg-gradient-to-r ${batch.gradient} text-theme-surface`}
@@ -461,4 +465,3 @@ const ClassScheduleSection = () => {
 };
 
 export default ClassScheduleSection;
-

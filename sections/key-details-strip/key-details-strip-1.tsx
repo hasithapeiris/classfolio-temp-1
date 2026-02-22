@@ -7,23 +7,23 @@ const KeyDetailsStrip = () => {
   const details = [
     {
       icon: Calendar,
-      label: "START DATE",
-      value: "February 1st, 2026",
+      label: "ආරම්භක දිනය",
+      value: "2026 පෙබරවාරි 01",
       gradient: "from-brand-red-500 to-brand-amber-500",
       bgGlow: "bg-brand-red-500/10",
       borderColor: "border-brand-red-500/30",
     },
     {
       icon: Clock,
-      label: "CLASS TIME",
-      value: "Every Saturday 7:00 PM",
+      label: "පන්ති වේලාව",
+      value: "සෑම සෙනසුරාදාවකම ප.ව. 7:00 ට",
       gradient: "from-brand-amber-500 to-brand-yellow-400",
       bgGlow: "bg-brand-amber-500/10",
       borderColor: "border-brand-amber-500/30",
     },
     {
       icon: MonitorPlay,
-      label: "MEDIUM",
+      label: "මාධ්‍යය",
       value: "Online (Zoom)",
       gradient: "from-brand-yellow-400 to-brand-amber-500",
       bgGlow: "bg-brand-yellow-500/10",
@@ -31,7 +31,7 @@ const KeyDetailsStrip = () => {
     },
     {
       icon: MapPin,
-      label: "PLATFORM",
+      label: "වේදිකාව",
       value: "Zoom Meeting Link",
       gradient: "from-brand-amber-500 to-brand-red-500",
       bgGlow: "bg-brand-amber-500/10",
@@ -39,8 +39,8 @@ const KeyDetailsStrip = () => {
     },
     {
       icon: DollarSign,
-      label: "COURSE FEE",
-      value: "LKR 2,500 / Month",
+      label: "පාඨමාලා ගාස්තුව",
+      value: "රු. 2,500 / මසකට",
       gradient: "from-brand-red-400 to-brand-amber-400",
       bgGlow: "bg-brand-red-500/10",
       borderColor: "border-brand-red-400/30",
@@ -72,7 +72,7 @@ const KeyDetailsStrip = () => {
   };
 
   return (
-    <section className="relative bg-theme-bg py-16 lg:py-24 overflow-hidden">
+    <section className="relative bg-theme-bg py-16 lg:py-24 overflow-hidden font-maname">
       {/* Background Effects */}
       <div className="absolute inset-0 bg-gradient-to-b from-theme-bg via-theme-surface to-theme-bg" />
 
@@ -120,20 +120,20 @@ const KeyDetailsStrip = () => {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            <span className="text-sm lg:text-base font-bold font-fm-malithi uppercase tracking-widest text-brand-amber-400/80 px-4 py-2 border border-brand-amber-400/30 rounded-full bg-brand-amber-500/5">
-              Course Information
+            <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-brand-amber-400/80 px-4 py-2 border border-brand-amber-400/30 rounded-full bg-brand-amber-500/5">
+              පාඨමාලා තොරතුරු
             </span>
           </motion.div>
 
           <motion.h2
-            className="text-4xl lg:text-6xl font-fm-basuru font-black text-white tracking-tight"
+            className="text-4xl lg:text-6xl font-black text-white tracking-tight"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, delay: 0.3 }}
           >
             <span className="bg-gradient-to-r from-white via-brand-amber-100 to-brand-amber-400 bg-clip-text text-transparent">
-              m%Odk úia;r
+              ප්‍රධාන විස්තර
             </span>
           </motion.h2>
         </motion.div>
@@ -259,4 +259,3 @@ const KeyDetailsStrip = () => {
 };
 
 export default KeyDetailsStrip;
-

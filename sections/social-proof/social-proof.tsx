@@ -7,20 +7,20 @@ const SocialProofSection = () => {
   const results = [
     {
       stat: "85%",
-      label: "A & B Passes",
-      description: "2025 A/L Batch",
+      label: "A & B සාමාර්ථ",
+      description: "2025 A/L කණ්ඩායම",
       gradient: "from-brand-amber-400 to-brand-yellow-500",
     },
     {
       stat: "120+",
-      label: "Students Taught",
-      description: "Since 2020",
+      label: "සමත්වූ සිසුන්",
+      description: "2020 සිට",
       gradient: "from-brand-red-400 to-brand-amber-400",
     },
     {
       stat: "4.8/5",
-      label: "Average Rating",
-      description: "Student Feedback",
+      label: "සාමාන්‍ය අගය",
+      description: "සිසුන්ගේ අදහස්",
       gradient: "from-brand-yellow-400 to-brand-amber-500",
     },
   ];
@@ -31,28 +31,28 @@ const SocialProofSection = () => {
       school: "Ananda College, Colombo",
       grade: "A Pass - 2025",
       quote:
-        "The weekly model papers and individual doubt sessions made all the difference. Sir's teaching method is clear and easy to understand.",
+        "සතිපතා ලැබුණු ආදර්ශ ප්‍රශ්න පත්‍ර සහ ගැටලු නිරාකරණය කිරීමේ සැසි මා හට විශාල පිටිවහලක් වුණා. සර්ගේ උගන්වන ක්‍රමය ඉතා පැහැදිලියි.",
     },
     {
       name: "Nethmi Silva",
       school: "Visakha Vidyalaya",
       grade: "A Pass - 2025",
       quote:
-        "Past paper discussions helped me understand exactly what examiners look for. I went from struggling to confident in just 6 months.",
+        "පසුගිය ප්‍රශ්න පත්‍ර සාකච්ඡා කිරීමෙන් විභාගයේදී ලකුණු ලැබෙන ආකාරය ගැන හොඳ අවබෝධයක් ලැබුණා. මාස 6ක් වැනි කෙටි කාලයකින් මා තුළ ලොකු විශ්වාසයක් ඇති වුණා.",
     },
     {
       name: "Ravindu Fernando",
       school: "Royal College",
       grade: "B Pass - 2025",
       quote:
-        "Small batch sizes meant I could ask questions freely. The recorded revisions were incredibly helpful during exam preparation.",
+        "කුඩා කණ්ඩායම් ලෙස ඉගැන්වීම නිසා ඕනෑම ප්‍රශ්නයක් නිදහසේ ඇසීමට අවස්ථාව ලැබුණා. පන්ති පටිගත කිරීම් විභාගයට පෙර නැවත පාඩම් බැලުމට ගොඩක් උදව් වුණා.",
     },
     {
       name: "Ishara Wickramasinghe",
       school: "Ladies' College, Colombo",
       grade: "A Pass - 2024",
       quote:
-        "Best ICT tuition I've attended. Sir explains complex database concepts in simple terms. Highly recommend!",
+        "මම සහභාගී වූ හොඳම ICT පන්තිය. දත්ත සමුදාය වැනි සංකීර්ණ කොටස් සර් ඉතා සරලව පැහැදිලි කර දෙනවා. අනිවාර්යයෙන්ම නිර්දේශ කරනවා!",
     },
   ];
 
@@ -80,7 +80,7 @@ const SocialProofSection = () => {
   };
 
   return (
-    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden">
+    <section className="relative bg-theme-bg py-20 lg:py-32 overflow-hidden font-maname">
       {/* Background Effects */}
       <div className="absolute inset-0 bg-gradient-to-b from-theme-bg via-brand-red-950/20 to-theme-bg" />
 
@@ -131,7 +131,7 @@ const SocialProofSection = () => {
               transition={{ duration: 0.6, delay: 0.1 }}
             >
               <span className="text-sm lg:text-base font-bold uppercase tracking-widest text-brand-amber-400/80 px-4 py-2 border border-brand-amber-400/30 rounded-full bg-brand-amber-500/5">
-                Proven Track Record
+                සාක්ෂි සහිත විශිෂ්ඨත්වය
               </span>
             </motion.div>
 
@@ -144,9 +144,9 @@ const SocialProofSection = () => {
               transition={{ duration: 0.8, delay: 0.2 }}
             >
               <span className="bg-gradient-to-r from-brand-amber-400 via-brand-yellow-400 to-brand-amber-500 bg-clip-text text-transparent">
-                Results
+                විශිෂ්ඨ ප්‍රතිඵල
               </span>{" "}
-              That Speak
+              ඉහළම මට්ටමෙන්
             </motion.h2>
 
             {/* Subtitle */}
@@ -157,7 +157,7 @@ const SocialProofSection = () => {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.8, delay: 0.3 }}
             >
-              Real students, real results, real success stories
+              අපගේ සිසුන්ගේ සැබෑ ජයග්‍රහණ සහ ඔවුන්ගේ අදහස්.
             </motion.p>
           </motion.div>
 
@@ -256,7 +256,9 @@ const SocialProofSection = () => {
                 Testimonials
               </span>
             </h3>
-            <p className="text-theme-muted">Hear from our successful students</p>
+            <p className="text-theme-muted">
+              Hear from our successful students
+            </p>
           </motion.div>
 
           {/* Testimonials Grid */}
@@ -380,4 +382,3 @@ const SocialProofSection = () => {
 };
 
 export default SocialProofSection;
-
