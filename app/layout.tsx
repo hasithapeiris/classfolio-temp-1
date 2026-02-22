@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Outfit, Inter } from "next/font/google";
+import { Outfit, Inter, Maname } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 
@@ -13,6 +13,12 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
+const maname = Maname({
+  variable: "--font-maname",
+  subsets: ["sinhala"],
+  weight: "400",
+});
+
 const fmBasuru = localFont({
   src: "./fonts/FM_Basuru.ttf",
   variable: "--font-fm-basuru",
@@ -22,12 +28,6 @@ const fmBasuru = localFont({
 const fmMalithi = localFont({
   src: "./fonts/FM_Malithi.ttf",
   variable: "--font-fm-malithi",
-  weight: "100 900",
-});
-
-const mahee = localFont({
-  src: "./fonts/mahee.ttf",
-  variable: "--font-mahee",
   weight: "100 900",
 });
 
@@ -44,7 +44,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${outfit.variable} ${inter.variable} ${fmBasuru.variable} ${fmMalithi.variable} ${mahee.variable}`}
+      className={`${outfit.variable} ${inter.variable} ${maname.variable} ${fmBasuru.variable} ${fmMalithi.variable}`}
     >
       <body className="antialiased">{children}</body>
     </html>

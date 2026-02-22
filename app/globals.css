@@ -42,9 +42,9 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-inter);
   --font-heading: var(--font-outfit);
+  --font-maname: var(--font-maname);
   --font-fm-basuru: var(--font-fm-basuru);
   --font-fm-malithi: var(--font-fm-malithi);
-  --font-mahee: var(--font-mahee);
 
   --color-theme-bg: #020617;
   --color-theme-surface: #0f172a;
@@ -109,6 +109,6 @@ h6 {
   font-family: var(--font-fm-malithi);
 }
 
-.font-mahee {
-  font-family: var(--font-mahee);
-}
+/* .font-maname {
+  font-family: var(--font-maname);
+} */

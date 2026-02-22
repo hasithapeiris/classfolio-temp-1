@@ -223,8 +223,8 @@ const HeroSection = () => {
                     nKavdrkdhl
                   </span>
                 </h3>
-                <p className="font-fm-malithi text-brand-red-400 font-semibold text-lg lg:text-xl">
-                  ysf;k foa fjkakE" fjk foa ys;d.kak nE'
+                <p className="font-maname text-brand-red-400 text-lg lg:text-xl">
+                  හිතෙන දේ වෙන්නෑ, වෙන දේ හිතාගන්න බෑ.
                 </p>
               </motion.div>
             </div>
@@ -299,4 +299,3 @@ const HeroSection = () => {
 };
 
 export default HeroSection;
-
